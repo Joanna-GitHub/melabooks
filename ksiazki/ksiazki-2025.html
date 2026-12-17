@@ -59,22 +59,25 @@
     async function wczytajOkladki() {
       const kontener = document.getElementById('kontener-okladek');
       try {
-        const res = await fetch('okladki-2025.json');
-        if (!res.ok) throw new Error('Nie udało się wczytać okladki-2025.json');
+        const res = await fetch('ksiazki-2025.json');
+        if (!res.ok) throw new Error('Nie udało się wczytać ksiazki-2025.json');
         const okladki = await res.json();
 
         kontener.innerHTML = '';
         okladki.forEach(k => {
+          // pomiń rekordy bez okładki (np. "2025 on Goodreads" bez src)
+          if (!k.cover && !k.src) return;
+
           const a = document.createElement('a');
           a.href = k.url;
           a.target = '_blank';
           a.rel = 'noopener noreferrer';
-          a.title = `${k.title} — ${k.author}${k.rating ? ` (${k.rating}★)` : ''}`;
+          a.title = `${k.title || ''} — ${k.author || ''}${k.rating ? ` (${k.rating}★)` : ''}`;
           if (k.rating != null) a.dataset.rating = String(k.rating);
 
           const img = document.createElement('img');
-          img.src = k.src;
-          img.alt = `${k.title} by ${k.author}`;
+          img.src = k.cover || k.src;
+          img.alt = `${k.title || ''} by ${k.author || ''}`;
           img.loading = 'lazy';
 
           a.appendChild(img);
