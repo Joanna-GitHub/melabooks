@@ -1,741 +1,1481 @@
 [
   {
+    "bookId": "24817626",
+    "title": "Go Set a Watchman",
+    "author": "Harper Lee",
+    "url": "https://www.goodreads.com/book/show/24817626-go-set-a-watchman",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1451442088l/24817626.jpg",
     "alt": "Go Set a Watchman by Harper Lee"
   },
   {
+    "bookId": "306841",
+    "title": "Old Friends and New Fancies",
+    "author": "Sybil G. Brinton",
+    "url": "https://www.goodreads.com/book/show/306841.Old_Friends_and_New_Fancies",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1436546091l/306841._SX318_.jpg",
     "alt": "Old Friends and New Fancies by Sybil G. Brinton"
   },
   {
+    "bookId": "15686",
+    "title": "The Outsider",
+    "author": "Albert Camus",
+    "url": "https://www.goodreads.com/book/show/15686.The_Outsider",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1435772042l/15686._SY475_.jpg",
     "alt": "The Outsider by Albert Camus"
   },
   {
+    "bookId": "21548417",
+    "title": "Vera",
+    "author": "Elizabeth von Arnim",
+    "url": "https://www.goodreads.com/book/show/21548417-vera",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1677810091l/21548417._SY475_.jpg",
     "alt": "Vera by Elizabeth von Arnim"
   },
   {
+    "bookId": "2702679",
+    "title": "The Doves of Venus",
+    "author": "Olivia Manning",
+    "url": "https://www.goodreads.com/book/show/2702679-the-doves-of-venus",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1271858766l/2702679.jpg",
     "alt": "The Doves of Venus by Olivia Manning"
   },
   {
+    "bookId": "61842705",
+    "title": "Chołod",
+    "author": "Szczepan Twardoch",
+    "url": "https://www.goodreads.com/book/show/61842705-cho-od",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1664097004l/61842705._SY475_.jpg",
     "alt": "Chołod by Szczepan Twardoch"
   },
   {
+    "bookId": "54784438",
+    "title": "Kajś. Opowieść o Górnym Śląsku",
+    "author": "Zbigniew Rokita",
+    "url": "https://www.goodreads.com/book/show/54784438-kaj-opowie-o-g-rnym-l-sku",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1596360869l/54784438._SY475_.jpg",
     "alt": "Kajś. Opowieść o Górnym Śląsku by Zbigniew Rokita"
   },
   {
+    "bookId": "8909",
+    "title": "The War of the Worlds",
+    "author": "H.G. Wells",
+    "url": "https://www.goodreads.com/book/show/8909.The_War_of_the_Worlds",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320391644l/8909.jpg",
     "alt": "The War of the Worlds by H.G. Wells"
   },
   {
+    "bookId": "68210",
+    "title": "Gilead",
+    "author": "Marilynne Robinson",
+    "url": "https://www.goodreads.com/book/show/68210.Gilead",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1558681761l/68210._SY475_.jpg",
     "alt": "Gilead by Marilynne Robinson"
   },
   {
+    "bookId": "218263854",
+    "title": "Słonimski. Heretyk na ambonie",
+    "author": "Joanna Kuciel-Frydryszak",
+    "url": "https://www.goodreads.com/book/show/218263854-s-onimski-heretyk-na-ambonie",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1725521580l/218263854._SY475_.jpg",
     "alt": "Słonimski. Heretyk na ambonie by Joanna Kuciel-Frydryszak"
   },
   {
+    "bookId": "43868109",
+    "title": "Empire of Pain",
+    "author": "Patrick Radden Keefe",
+    "url": "https://www.goodreads.com/book/show/43868109-empire-of-pain",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1611952534l/43868109.jpg",
     "alt": "Empire of Pain by Patrick Radden Keefe"
   },
   {
+    "bookId": "548146",
+    "title": "Love for Lydia",
+    "author": "H.E. Bates",
+    "url": "https://www.goodreads.com/book/show/548146.Love_for_Lydia",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1511795804l/548146._SY475_.jpg",
     "alt": "Love for Lydia by H.E. Bates"
   },
   {
+    "bookId": "23354383",
+    "title": "Drach",
+    "author": "Szczepan Twardoch",
+    "url": "https://www.goodreads.com/book/show/23354383-drach",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1413024329l/23354383.jpg",
     "alt": "Drach by Szczepan Twardoch"
   },
   {
+    "bookId": "59581565",
+    "title": "Where Was the Angel Going?",
+    "author": "Jan Balabán",
+    "url": "https://www.goodreads.com/book/show/59581565-where-was-the-angel-going",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1636489853l/59581565._SY475_.jpg",
     "alt": "Where Was the Angel Going? by Jan Balabán"
   },
   {
+    "bookId": "6305383",
+    "title": "Love's Harbinger",
+    "author": "Joan Smith",
+    "url": "https://www.goodreads.com/book/show/6305383-love-s-harbinger",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1298600771l/6305383.jpg",
     "alt": "Love's Harbinger by Joan Smith"
   },
   {
+    "bookId": "25865551",
+    "title": "Pijane banany",
+    "author": "Petr Šabach",
+    "url": "https://www.goodreads.com/book/show/25865551-pijane-banany",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1436270886l/25865551._SX318_.jpg",
     "alt": "Pijane banany by Petr Šabach"
   },
   {
+    "bookId": "204543369",
+    "title": "Nietuzinkowy sklep całodobowy",
+    "author": "Ho-yeon Kim",
+    "url": "https://www.goodreads.com/book/show/204543369-nietuzinkowy-sklep-ca-odobowy",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1704357900l/204543369._SX318_.jpg",
     "alt": "Nietuzinkowy sklep całodobowy by Ho-yeon Kim"
   },
   {
+    "bookId": "60177466",
+    "title": "Age of Vice",
+    "author": "Deepti Kapoor",
+    "url": "https://www.goodreads.com/book/show/60177466-age-of-vice",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1649098822l/60177466.jpg",
     "alt": "Age of Vice by Deepti Kapoor"
   },
   {
+    "bookId": "11",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "url": "https://www.goodreads.com/book/show/11.The_Hitchhiker_s_Guide_to_the_Galaxy",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1531891848l/11._SY475_.jpg",
     "alt": "The Hitchhiker's Guide to the Galaxy by Douglas Adams"
   },
   {
+    "bookId": "3467242",
+    "title": "The Waltzing Widow",
+    "author": "Joan Smith",
+    "url": "https://www.goodreads.com/book/show/3467242-the-waltzing-widow",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1298688902l/3467242.jpg",
     "alt": "The Waltzing Widow by Joan Smith"
   },
   {
+    "bookId": "56077",
+    "title": "Sweet Thursday",
+    "author": "John Steinbeck",
+    "url": "https://www.goodreads.com/book/show/56077.Sweet_Thursday",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386924622l/56077.jpg",
     "alt": "Sweet Thursday by John Steinbeck"
   },
   {
+    "bookId": "19351",
+    "title": "The Epic of Gilgamesh",
+    "author": "Unknown",
+    "url": "https://www.goodreads.com/book/show/19351.The_Epic_of_Gilgamesh",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1388287904l/19351.jpg",
     "alt": "The Epic of Gilgamesh by Unknown"
   },
   {
+    "bookId": "1266963",
+    "title": "William",
+    "author": "Cicely Mary Hamilton",
+    "url": "https://www.goodreads.com/book/show/1266963.William",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1450391666l/1266963._SX318_.jpg",
     "alt": "William by Cicely Mary Hamilton"
   },
   {
+    "bookId": "13547381",
+    "title": "Love Anthony",
+    "author": "Lisa Genova",
+    "url": "https://www.goodreads.com/book/show/13547381-love-anthony",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1339757265l/13547381.jpg",
     "alt": "Love Anthony by Lisa Genova"
   },
   {
+    "bookId": "17356826",
+    "title": "In Diamond Square",
+    "author": "Mercè Rodoreda",
+    "url": "https://www.goodreads.com/book/show/17356826-in-diamond-square",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1362917783l/17356826.jpg",
     "alt": "In Diamond Square by Mercè Rodoreda"
   },
   {
+    "bookId": "249823",
+    "title": "Diary of a Provincial Lady",
+    "author": "E.M. Delafield",
+    "url": "https://www.goodreads.com/book/show/249823.Diary_of_a_Provincial_Lady",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1408938782l/249823.jpg",
     "alt": "Diary of a Provincial Lady by E.M. Delafield"
   },
   {
+    "bookId": "220389458",
+    "title": "Cruel Winter with You",
+    "author": "Ali Hazelwood",
+    "url": "https://www.goodreads.com/book/show/220389458-cruel-winter-with-you",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1728852405l/220389458._SY475_.jpg",
     "alt": "Cruel Winter with You by Ali Hazelwood"
   },
   {
+    "bookId": "17307205",
+    "title": "Frederica",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/17307205-frederica",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1364250933l/17307205.jpg",
     "alt": "Frederica by Georgette Heyer"
   },
   {
+    "bookId": "212808709",
+    "title": "Deep End",
+    "author": "Ali Hazelwood",
+    "url": "https://www.goodreads.com/book/show/212808709-deep-end",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1718998299l/212808709._SX318_.jpg",
     "alt": "Deep End by Ali Hazelwood"
   },
   {
+    "bookId": "26216013",
+    "title": "Venetia",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/26216013-venetia",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1441243544l/26216013._SY475_.jpg",
     "alt": "Venetia by Georgette Heyer"
   },
   {
+    "bookId": "59734202",
+    "title": "Should I Tell You?",
+    "author": "Jill Mansell",
+    "url": "https://www.goodreads.com/book/show/59734202-should-i-tell-you",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1638342318l/59734202._SY475_.jpg",
     "alt": "Should I Tell You? by Jill Mansell"
   },
   {
+    "bookId": "17162570",
+    "title": "How to Misbehave",
+    "author": "Ruthie Knox",
+    "url": "https://www.goodreads.com/book/show/17162570-how-to-misbehave",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1688958846l/17162570._SX318_.jpg",
     "alt": "How to Misbehave by Ruthie Knox"
   },
   {
+    "bookId": "44318414",
+    "title": "The Dutch House",
+    "author": "Ann Patchett",
+    "url": "https://www.goodreads.com/book/show/44318414-the-dutch-house",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1552334367l/44318414.jpg",
     "alt": "The Dutch House by Ann Patchett"
   },
   {
+    "bookId": "311164",
+    "title": "Black Sheep",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/311164.Black_Sheep",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320483878l/311164.jpg",
     "alt": "Black Sheep by Georgette Heyer"
   },
   {
+    "bookId": "204360394",
+    "title": "Drabina",
+    "author": "Yevhenia Kuznetsova",
+    "url": "https://www.goodreads.com/book/show/204360394-drabina",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1703591911l/204360394._SX318_.jpg",
     "alt": "Drabina by Yevhenia Kuznetsova"
   },
   {
+    "bookId": "2033755",
+    "title": "Precious Bane",
+    "author": "Mary Webb",
+    "url": "https://www.goodreads.com/book/show/2033755.Precious_Bane",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1504709539l/2033755._SX318_.jpg",
     "alt": "Precious Bane by Mary Webb"
   },
   {
+    "bookId": "203789",
+    "title": "The Europeans",
+    "author": "Henry James",
+    "url": "https://www.goodreads.com/book/show/203789.The_Europeans",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1172651355l/203789.jpg",
     "alt": "The Europeans by Henry James"
   },
   {
+    "bookId": "49023132",
+    "title": "The Other Bennet Sister",
+    "author": "Janice Hadlow",
+    "url": "https://www.goodreads.com/book/show/49023132-the-other-bennet-sister",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1575215527l/49023132._SY475_.jpg",
     "alt": "The Other Bennet Sister by Janice Hadlow"
   },
   {
+    "bookId": "34484",
+    "title": "Small Gods",
+    "author": "Terry Pratchett",
+    "url": "https://www.goodreads.com/book/show/34484.Small_Gods",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1390899426l/34484.jpg",
     "alt": "Small Gods by Terry Pratchett"
   },
   {
+    "bookId": "226980",
+    "title": "The Sweet Dove Died",
+    "author": "Barbara Pym",
+    "url": "https://www.goodreads.com/book/show/226980.The_Sweet_Dove_Died",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1356450254l/226980.jpg",
     "alt": "The Sweet Dove Died by Barbara Pym"
   },
   {
+    "bookId": "24044778",
+    "title": "The Provincial Lady Goes Further",
+    "author": "E.M. Delafield",
+    "url": "https://www.goodreads.com/book/show/24044778-the-provincial-lady-goes-further",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1424040430l/24044778.jpg",
     "alt": "The Provincial Lady Goes Further by E.M. Delafield"
   },
   {
+    "bookId": "311182",
+    "title": "These Old Shades",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/311182.These_Old_Shades",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386920834l/311182.jpg",
     "alt": "These Old Shades by Georgette Heyer"
   },
   {
+    "bookId": "50241",
+    "title": "The Birds and Other Stories",
+    "author": "Daphne du Maurier",
+    "url": "https://www.goodreads.com/book/show/50241.The_Birds_and_Other_Stories",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1350640122l/50241.jpg",
     "alt": "The Birds and Other Stories by Daphne du Maurier"
   },
   {
+    "bookId": "311308",
+    "title": "Devil's Cub",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/311308.Devil_s_Cub",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386920835l/311308.jpg",
     "alt": "Devil's Cub by Georgette Heyer"
   },
   {
+    "bookId": "30212107",
+    "title": "Days Without End",
+    "author": "Sebastian Barry",
+    "url": "https://www.goodreads.com/book/show/30212107-days-without-end",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1471281193l/30212107.jpg",
     "alt": "Days Without End by Sebastian Barry"
   },
   {
+    "bookId": "1019255",
+    "title": "Loving And Giving",
+    "author": "Molly Keane",
+    "url": "https://www.goodreads.com/book/show/1019255.Loving_And_Giving",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328729207l/1019255.jpg",
     "alt": "Loving And Giving by Molly Keane"
   },
   {
+    "bookId": "228560",
+    "title": "Sophie’s Choice",
+    "author": "William Styron",
+    "url": "https://www.goodreads.com/book/show/228560.Sophie_s_Choice",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1356714742l/228560.jpg",
     "alt": "Sophie’s Choice by William Styron"
   },
   {
+    "bookId": "25932",
+    "title": "Lost Illusions",
+    "author": "Honoré de Balzac",
+    "url": "https://www.goodreads.com/book/show/25932.Lost_Illusions",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348557220l/25932.jpg",
     "alt": "Lost Illusions by Honoré de Balzac"
   },
   {
+    "bookId": "5470",
+    "title": "1984",
+    "author": "George Orwell",
+    "url": "https://www.goodreads.com/book/show/5470.1984",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348990566l/5470.jpg",
     "alt": "1984 by George Orwell"
   },
   {
+    "bookId": "31168",
+    "title": "Shirley",
+    "author": "Charlotte Brontë",
+    "url": "https://www.goodreads.com/book/show/31168.Shirley",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1422609409l/31168.jpg",
     "alt": "Shirley by Charlotte Brontë"
   },
   {
+    "bookId": "7133774",
+    "title": "Lantana Lane",
+    "author": "Eleanor Dark",
+    "url": "https://www.goodreads.com/book/show/7133774-lantana-lane",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1308069264l/7133774.jpg",
     "alt": "Lantana Lane by Eleanor Dark"
   },
   {
+    "bookId": "335802",
+    "title": "A History of Bombing",
+    "author": "Sven Lindqvist",
+    "url": "https://www.goodreads.com/book/show/335802.A_History_of_Bombing",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328752594l/335802.jpg",
     "alt": "A History of Bombing by Sven Lindqvist"
   },
   {
+    "bookId": "1035708",
+    "title": "Mr Skeffington",
+    "author": "Elizabeth von Arnim",
+    "url": "https://www.goodreads.com/book/show/1035708.Mr_Skeffington",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1504604129l/1035708._SY475_.jpg",
     "alt": "Mr Skeffington by Elizabeth von Arnim"
   },
   {
+    "bookId": "6450817",
+    "title": "Love and Summer",
+    "author": "William Trevor",
+    "url": "https://www.goodreads.com/book/show/6450817-love-and-summer",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1442952437l/6450817._SY475_.jpg",
     "alt": "Love and Summer by William Trevor"
   },
   {
+    "bookId": "6957682",
+    "title": "A Kiss at Midnight",
+    "author": "Eloisa James",
+    "url": "https://www.goodreads.com/book/show/6957682-a-kiss-at-midnight",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1294044185l/6957682.jpg",
     "alt": "A Kiss at Midnight by Eloisa James"
   },
   {
+    "bookId": "4772110",
+    "title": "Nocturnes",
+    "author": "Kazuo Ishiguro",
+    "url": "https://www.goodreads.com/book/show/4772110-nocturnes",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320430211l/4772110.jpg",
     "alt": "Nocturnes by Kazuo Ishiguro"
   },
   {
+    "bookId": "70198160",
+    "title": "Nim dojrzeją maliny",
+    "author": "Yevhenia Kuznetsova",
+    "url": "https://www.goodreads.com/book/show/70198160-nim-dojrzej-maliny",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1671389545l/70198160._SX318_.jpg",
     "alt": "Nim dojrzeją maliny by Yevhenia Kuznetsova"
   },
   {
+    "bookId": "468300",
+    "title": "The Loving Spirit",
+    "author": "Daphne du Maurier",
+    "url": "https://www.goodreads.com/book/show/468300.The_Loving_Spirit",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1504745963l/468300._SY475_.jpg",
     "alt": "The Loving Spirit by Daphne du Maurier"
   },
   {
+    "bookId": "43989236",
+    "title": "The Flirt",
+    "author": "Marion Chesney",
+    "url": "https://www.goodreads.com/book/show/43989236-the-flirt",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1550023747l/43989236._SY475_.jpg",
     "alt": "The Flirt by Marion Chesney"
   },
   {
+    "bookId": "58314",
+    "title": "The Elementary Particles",
+    "author": "Michel Houellebecq",
+    "url": "https://www.goodreads.com/book/show/58314.The_Elementary_Particles",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1604164454l/58314._SY475_.jpg",
     "alt": "The Elementary Particles by Michel Houellebecq"
   },
   {
+    "bookId": "13537029",
+    "title": "The Song of Achilles",
+    "author": "Madeline Miller",
+    "url": "https://www.goodreads.com/book/show/13537029-the-song-of-achilles",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1584274906l/13537029._SY475_.jpg",
     "alt": "The Song of Achilles by Madeline Miller"
   },
   {
+    "bookId": "62971668",
+    "title": "Someone Else's Shoes",
+    "author": "Jojo Moyes",
+    "url": "https://www.goodreads.com/book/show/62971668-someone-else-s-shoes",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1666822989l/62971668.jpg",
     "alt": "Someone Else's Shoes by Jojo Moyes"
   },
   {
+    "bookId": "8546358",
+    "title": "The Peach Keeper",
+    "author": "Sarah Addison Allen",
+    "url": "https://www.goodreads.com/book/show/8546358-the-peach-keeper",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320549305l/8546358.jpg",
     "alt": "The Peach Keeper by Sarah Addison Allen"
   },
   {
+    "bookId": "23929479",
+    "title": "Soumission",
+    "author": "Michel Houellebecq",
+    "url": "https://www.goodreads.com/book/show/23929479-soumission",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1759918962l/23929479._SY475_.jpg",
     "alt": "Soumission by Michel Houellebecq"
   },
   {
+    "bookId": "50279680",
+    "title": "We Begin at the End",
+    "author": "Chris  Whitaker",
+    "url": "https://www.goodreads.com/book/show/50279680-we-begin-at-the-end",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1603742175l/50279680.jpg",
     "alt": "We Begin at the End by Chris  Whitaker"
   },
   {
+    "bookId": "49119453",
+    "title": "The Tall Stranger",
+    "author": "D.E. Stevenson",
+    "url": "https://www.goodreads.com/book/show/49119453-the-tall-stranger",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1575716555l/49119453._SY475_.jpg",
     "alt": "The Tall Stranger by D.E. Stevenson"
   },
   {
+    "bookId": "38125061",
+    "title": "Advanced Physical Chemistry",
+    "author": "Susannah Nix",
+    "url": "https://www.goodreads.com/book/show/38125061-advanced-physical-chemistry",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1519162307l/38125061._SY475_.jpg",
     "alt": "Advanced Physical Chemistry by Susannah Nix"
   },
   {
+    "bookId": "57019575",
+    "title": "Elementary Romantic Calculus",
+    "author": "Susannah Nix",
+    "url": "https://www.goodreads.com/book/show/57019575-elementary-romantic-calculus",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1612962850l/57019575._SY475_.jpg",
     "alt": "Elementary Romantic Calculus by Susannah Nix"
   },
   {
+    "bookId": "2501938",
+    "title": "The Newspaper of Claremont Street",
+    "author": "Elizabeth Jolley",
+    "url": "https://www.goodreads.com/book/show/2501938.The_Newspaper_of_Claremont_Street",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1677793316l/2501938._SY475_.jpg",
     "alt": "The Newspaper of Claremont Street by Elizabeth Jolley"
   },
   {
+    "bookId": "18373",
+    "title": "Flowers for Algernon",
+    "author": "Daniel Keyes",
+    "url": "https://www.goodreads.com/book/show/18373.Flowers_for_Algernon",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1689071681l/18373.jpg",
     "alt": "Flowers for Algernon by Daniel Keyes"
   },
   {
+    "bookId": "21412360",
+    "title": "Nora Webster",
+    "author": "Colm Tóibín",
+    "url": "https://www.goodreads.com/book/show/21412360-nora-webster",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1451442745l/21412360.jpg",
     "alt": "Nora Webster by Colm Tóibín"
   },
   {
+    "bookId": "60318890",
+    "title": "The Winners",
+    "author": "Fredrik Backman",
+    "url": "https://www.goodreads.com/book/show/60318890-the-winners",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1645483248l/60318890._SY475_.jpg",
     "alt": "The Winners by Fredrik Backman"
   },
   {
+    "bookId": "511794",
+    "title": "Myself When Young",
+    "author": "Daphne du Maurier",
+    "url": "https://www.goodreads.com/book/show/511794.Myself_When_Young",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328848519l/511794.jpg",
     "alt": "Myself When Young by Daphne du Maurier"
   },
   {
+    "bookId": "4980",
+    "title": "Breakfast of Champions",
+    "author": "Kurt Vonnegut Jr.",
+    "url": "https://www.goodreads.com/book/show/4980.Breakfast_of_Champions",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1327934446l/4980.jpg",
     "alt": "Breakfast of Champions by Kurt Vonnegut Jr."
   },
   {
+    "bookId": "11100038",
+    "title": "The Charmers",
+    "author": "Stella Gibbons",
+    "url": "https://www.goodreads.com/book/show/11100038-the-charmers",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1330387565l/11100038.jpg",
     "alt": "The Charmers by Stella Gibbons"
   },
   {
+    "bookId": "2162324",
+    "title": "Ziemia obiecana",
+    "author": "Władysław Stanisław Reymont",
+    "url": "https://www.goodreads.com/book/show/2162324.Ziemia_obiecana",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1240827678l/2162324.jpg",
     "alt": "Ziemia obiecana by Władysław Stanisław Reymont"
   },
   {
+    "bookId": "512338",
+    "title": "Cotillion",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/512338.Cotillion",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1452084236l/512338._SY475_.jpg",
     "alt": "Cotillion by Georgette Heyer"
   },
   {
+    "bookId": "107779",
+    "title": "The Bride",
+    "author": "Julie Garwood",
+    "url": "https://www.goodreads.com/book/show/107779.The_Bride",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1334369134l/107779.jpg",
     "alt": "The Bride by Julie Garwood"
   },
   {
+    "bookId": "61115572",
+    "title": "Together, Again",
+    "author": "Milly Johnson",
+    "url": "https://www.goodreads.com/book/show/61115572-together-again",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1677878523l/61115572._SY475_.jpg",
     "alt": "Together, Again by Milly Johnson"
   },
   {
+    "bookId": "24883170",
+    "title": "The Boy Most Likely To",
+    "author": "Huntley Fitzpatrick",
+    "url": "https://www.goodreads.com/book/show/24883170-the-boy-most-likely-to",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1425410835l/24883170.jpg",
     "alt": "The Boy Most Likely To by Huntley Fitzpatrick"
   },
   {
+    "bookId": "17878586",
+    "title": "Mrs. Drew Plays Her Hand",
+    "author": "Carla Kelly",
+    "url": "https://www.goodreads.com/book/show/17878586-mrs-drew-plays-her-hand",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1367518403l/17878586.jpg",
     "alt": "Mrs. Drew Plays Her Hand by Carla Kelly"
   },
   {
+    "bookId": "6822706",
+    "title": "A Simple Story",
+    "author": "Elizabeth Inchbald",
+    "url": "https://www.goodreads.com/book/show/6822706-a-simple-story",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348237848l/6822706.jpg",
     "alt": "A Simple Story by Elizabeth Inchbald"
   },
   {
+    "bookId": "42092420",
+    "title": "Smouldering Fire",
+    "author": "D.E. Stevenson",
+    "url": "https://www.goodreads.com/book/show/42092420-smouldering-fire",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1538184577l/42092420._SY475_.jpg",
     "alt": "Smouldering Fire by D.E. Stevenson"
   },
   {
+    "bookId": "7714",
+    "title": "Pygmalion",
+    "author": "George Bernard Shaw",
+    "url": "https://www.goodreads.com/book/show/7714.Pygmalion",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1453757285l/7714._SY475_.jpg",
     "alt": "Pygmalion by George Bernard Shaw"
   },
   {
+    "bookId": "53061",
+    "title": "Death in Venice",
+    "author": "Thomas Mann",
+    "url": "https://www.goodreads.com/book/show/53061.Death_in_Venice",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1627232919l/53061._SY475_.jpg",
     "alt": "Death in Venice by Thomas Mann"
   },
   {
+    "bookId": "45298339",
+    "title": "Mix Tape",
+    "author": "Jane Sanderson",
+    "url": "https://www.goodreads.com/book/show/45298339-mix-tape",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1579283201l/45298339._SY475_.jpg",
     "alt": "Mix Tape by Jane Sanderson"
   },
   {
+    "bookId": "28214365",
+    "title": "Commonwealth",
+    "author": "Ann Patchett",
+    "url": "https://www.goodreads.com/book/show/28214365-commonwealth",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1483278132l/28214365._SY475_.jpg",
     "alt": "Commonwealth by Ann Patchett"
   },
   {
+    "bookId": "42406000",
+    "title": "Gone to Earth",
+    "author": "Mary Webb",
+    "url": "https://www.goodreads.com/book/show/42406000-gone-to-earth",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1540120450l/42406000._SY475_.jpg",
     "alt": "Gone to Earth by Mary Webb"
   },
   {
+    "bookId": "59887",
+    "title": "The Promise",
+    "author": "Danielle Steel",
+    "url": "https://www.goodreads.com/book/show/59887.The_Promise",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1408930765l/59887.jpg",
     "alt": "The Promise by Danielle Steel"
   },
   {
+    "bookId": "311150",
+    "title": "Arabella",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/311150.Arabella",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1323965579l/311150.jpg",
     "alt": "Arabella by Georgette Heyer"
   },
   {
+    "bookId": "1232",
+    "title": "The Shadow of the Wind",
+    "author": "Carlos Ruiz Zafón",
+    "url": "https://www.goodreads.com/book/show/1232.The_Shadow_of_the_Wind",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1628791882l/1232._SY475_.jpg",
     "alt": "The Shadow of the Wind by Carlos Ruiz Zafón"
   },
   {
+    "bookId": "11295643",
+    "title": "Lords and Ladies",
+    "author": "Terry Pratchett",
+    "url": "https://www.goodreads.com/book/show/11295643-lords-and-ladies",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1607058131l/11295643.jpg",
     "alt": "Lords and Ladies by Terry Pratchett"
   },
   {
+    "bookId": "129909",
+    "title": "The Boy Who Was Raised as a Dog",
+    "author": "Bruce D. Perry",
+    "url": "https://www.goodreads.com/book/show/129909.The_Boy_Who_Was_Raised_as_a_Dog",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1387708713l/129909.jpg",
     "alt": "The Boy Who Was Raised as a Dog by Bruce D. Perry"
   },
   {
+    "bookId": "62397519",
+    "title": "Between Us",
+    "author": "Mhairi McFarlane",
+    "url": "https://www.goodreads.com/book/show/62397519-between-us",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1676056440l/62397519._SY475_.jpg",
     "alt": "Between Us by Mhairi McFarlane"
   },
   {
+    "bookId": "57072920",
+    "title": "Under a Dark Moon",
+    "author": "Stella Riley",
+    "url": "https://www.goodreads.com/book/show/57072920-under-a-dark-moon",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1613386856l/57072920._SY475_.jpg",
     "alt": "Under a Dark Moon by Stella Riley"
   },
   {
+    "bookId": "14662",
+    "title": "The Red and the Black",
+    "author": "Stendhal",
+    "url": "https://www.goodreads.com/book/show/14662.The_Red_and_the_Black",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1635011110l/14662._SY475_.jpg",
     "alt": "The Red and the Black by Stendhal"
   },
   {
+    "bookId": "11544386",
+    "title": "A Garden Folly",
+    "author": "Candice Hern",
+    "url": "https://www.goodreads.com/book/show/11544386-a-garden-folly",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1415386194l/11544386.jpg",
     "alt": "A Garden Folly by Candice Hern"
   },
   {
+    "bookId": "7664334",
+    "title": "Amy & Roger's Epic Detour",
+    "author": "Morgan Matson",
+    "url": "https://www.goodreads.com/book/show/7664334-amy-roger-s-epic-detour",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1327989202l/7664334.jpg",
     "alt": "Amy & Roger's Epic Detour by Morgan Matson"
   },
   {
+    "bookId": "54120408",
+    "title": "Klara and the Sun",
+    "author": "Kazuo Ishiguro",
+    "url": "https://www.goodreads.com/book/show/54120408-klara-and-the-sun",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1603206535l/54120408._SY475_.jpg",
     "alt": "Klara and the Sun by Kazuo Ishiguro"
   },
   {
+    "bookId": "50056075",
+    "title": "The Heart Principle",
+    "author": "Helen  Hoang",
+    "url": "https://www.goodreads.com/book/show/50056075-the-heart-principle",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1634059904l/50056075._SY475_.jpg",
     "alt": "The Heart Principle by Helen  Hoang"
   },
   {
+    "bookId": "17248723",
+    "title": "China Court",
+    "author": "Rumer Godden",
+    "url": "https://www.goodreads.com/book/show/17248723-china-court",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1365072066l/17248723.jpg",
     "alt": "China Court by Rumer Godden"
   },
   {
+    "bookId": "8254476",
+    "title": "W rajskiej dolinie wśród zielska",
+    "author": "Jacek Hugo-Bader",
+    "url": "https://www.goodreads.com/book/show/8254476-w-rajskiej-dolinie-w-r-d-zielska",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1796471674l/8254476.jpg",
     "alt": "W rajskiej dolinie wśród zielska by Jacek Hugo-Bader"
   },
   {
+    "bookId": "50251",
+    "title": "The Parasites",
+    "author": "Daphne du Maurier",
+    "url": "https://www.goodreads.com/book/show/50251.The_Parasites",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1415589298l/50251.jpg",
     "alt": "The Parasites by Daphne du Maurier"
   },
   {
+    "bookId": "4682558",
+    "title": "The Book of Night Women",
+    "author": "Marlon James",
+    "url": "https://www.goodreads.com/book/show/4682558-the-book-of-night-women",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1442717381l/4682558._SX318_.jpg",
     "alt": "The Book of Night Women by Marlon James"
   },
   {
+    "bookId": "538871",
+    "title": "The Doll",
+    "author": "Bolesław Prus",
+    "url": "https://www.goodreads.com/book/show/538871.The_Doll",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1355045250l/538871.jpg",
     "alt": "The Doll by Bolesław Prus"
   },
   {
+    "bookId": "307794",
+    "title": "Jennie Gerhardt",
+    "author": "Theodore Dreiser",
+    "url": "https://www.goodreads.com/book/show/307794.Jennie_Gerhardt",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1349037076l/307794.jpg",
     "alt": "Jennie Gerhardt by Theodore Dreiser"
   },
   {
+    "bookId": "10474691",
+    "title": "Biała gorączka",
+    "author": "Jacek Hugo-Bader",
+    "url": "https://www.goodreads.com/book/show/10474691-bia-a-gor-czka",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1796471701l/10474691.jpg",
     "alt": "Biała gorączka by Jacek Hugo-Bader"
   },
   {
+    "bookId": "246225",
+    "title": "Strong Poison",
+    "author": "Dorothy L. Sayers",
+    "url": "https://www.goodreads.com/book/show/246225.Strong_Poison",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1486963427l/246225._SY475_.jpg",
     "alt": "Strong Poison by Dorothy L. Sayers"
   },
   {
+    "bookId": "2153405",
+    "title": "Still Alice",
+    "author": "Lisa Genova",
+    "url": "https://www.goodreads.com/book/show/2153405.Still_Alice",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1236089972l/2153405.jpg",
     "alt": "Still Alice by Lisa Genova"
   },
   {
+    "bookId": "54248624",
+    "title": "Synapsy Marii H.",
+    "author": "Hanna Krall",
+    "url": "https://www.goodreads.com/book/show/54248624-synapsy-marii-h",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1592997167l/54248624.jpg",
     "alt": "Synapsy Marii H. by Hanna Krall"
   },
   {
+    "bookId": "89724",
+    "title": "We Have Always Lived in the Castle",
+    "author": "Shirley Jackson",
+    "url": "https://www.goodreads.com/book/show/89724.We_Have_Always_Lived_in_the_Castle",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1746532708l/89724._SY475_.jpg",
     "alt": "We Have Always Lived in the Castle by Shirley Jackson"
   },
   {
+    "bookId": "111151",
+    "title": "The Love of a Good Woman",
+    "author": "Alice Munro",
+    "url": "https://www.goodreads.com/book/show/111151.The_Love_of_a_Good_Woman",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1364181686l/111151.jpg",
     "alt": "The Love of a Good Woman by Alice Munro"
   },
   {
+    "bookId": "18545",
+    "title": "Rosencrantz and Guildenstern Are Dead",
+    "author": "Tom Stoppard",
+    "url": "https://www.goodreads.com/book/show/18545.Rosencrantz_and_Guildenstern_Are_Dead",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1338735611l/18545.jpg",
     "alt": "Rosencrantz and Guildenstern Are Dead by Tom Stoppard"
   },
   {
+    "bookId": "6567844",
+    "title": "Men at Arms",
+    "author": "Terry Pratchett",
+    "url": "https://www.goodreads.com/book/show/6567844-men-at-arms",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1418494748l/6567844.jpg",
     "alt": "Men at Arms by Terry Pratchett"
   },
   {
+    "bookId": "2553080",
+    "title": "The Diviners",
+    "author": "Margaret Laurence",
+    "url": "https://www.goodreads.com/book/show/2553080.The_Diviners",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1335350633l/2553080.jpg",
     "alt": "The Diviners by Margaret Laurence"
   },
   {
+    "bookId": "10303768",
+    "title": "The Vet's Daughter",
+    "author": "Barbara Comyns",
+    "url": "https://www.goodreads.com/book/show/10303768-the-vet-s-daughter",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1295863052l/10303768.jpg",
     "alt": "The Vet's Daughter by Barbara Comyns"
   },
   {
+    "bookId": "933516",
+    "title": "Fidelity",
+    "author": "Susan Glaspell",
+    "url": "https://www.goodreads.com/book/show/933516.Fidelity",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1327411519l/933516.jpg",
     "alt": "Fidelity by Susan Glaspell"
   },
   {
+    "bookId": "22025640",
+    "title": "Widziałam. Opowieści wojenne",
+    "author": "Maria Wiernikowska",
+    "url": "https://www.goodreads.com/book/show/22025640-widzia-am-opowie-ci-wojenne",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1398856886l/22025640.jpg",
     "alt": "Widziałam. Opowieści wojenne by Maria Wiernikowska"
   },
   {
+    "bookId": "2699397",
+    "title": "Placówka",
+    "author": "Bolesław Prus",
+    "url": "https://www.goodreads.com/book/show/2699397-plac-wka",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1422788413l/2699397.jpg",
     "alt": "Placówka by Bolesław Prus"
   },
   {
+    "bookId": "6149",
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "url": "https://www.goodreads.com/book/show/6149.Beloved",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1722944318l/6149._SY475_.jpg",
     "alt": "Beloved by Toni Morrison"
   },
   {
+    "bookId": "383204",
+    "title": "Lois the Witch",
+    "author": "Elizabeth Gaskell",
+    "url": "https://www.goodreads.com/book/show/383204.Lois_the_Witch",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1324219326l/383204.jpg",
     "alt": "Lois the Witch by Elizabeth Gaskell"
   },
   {
+    "bookId": "311095",
+    "title": "The Unknown Ajax",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/311095.The_Unknown_Ajax",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320389044l/311095.jpg",
     "alt": "The Unknown Ajax by Georgette Heyer"
   },
   {
+    "bookId": "60562792",
+    "title": "Proszę państwa do gazu",
+    "author": "Tadeusz Borowski",
+    "url": "https://www.goodreads.com/book/show/60562792-prosz-pa-stwa-do-gazu",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1646607726l/60562792._SX318_.jpg",
     "alt": "Proszę państwa do gazu by Tadeusz Borowski"
   },
   {
+    "bookId": "35278395",
+    "title": "Emancypantki",
+    "author": "Bolesław Prus",
+    "url": "https://www.goodreads.com/book/show/35278395-emancypantki",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1496308930l/35278395._SX318_.jpg",
     "alt": "Emancypantki by Bolesław Prus"
   },
   {
+    "bookId": "2703215",
+    "title": "Anderby Wold",
+    "author": "Winifred Holtby",
+    "url": "https://www.goodreads.com/book/show/2703215-anderby-wold",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1486582080l/2703215._SY475_.jpg",
     "alt": "Anderby Wold by Winifred Holtby"
   },
   {
+    "bookId": "32108",
+    "title": "The Talisman Ring",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/32108.The_Talisman_Ring",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1388203991l/32108.jpg",
     "alt": "The Talisman Ring by Georgette Heyer"
   },
   {
+    "bookId": "2124246",
+    "title": "The Stepford Wives",
+    "author": "Ira Levin",
+    "url": "https://www.goodreads.com/book/show/2124246.The_Stepford_Wives",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1269906510l/2124246.jpg",
     "alt": "The Stepford Wives by Ira Levin"
   },
   {
+    "bookId": "578367",
+    "title": "Old Goriot",
+    "author": "Honoré de Balzac",
+    "url": "https://www.goodreads.com/book/show/578367.Old_Goriot",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1397873613l/578367.jpg",
     "alt": "Old Goriot by Honoré de Balzac"
   },
   {
+    "bookId": "14241",
+    "title": "The Liars' Club",
+    "author": "Mary Karr",
+    "url": "https://www.goodreads.com/book/show/14241.The_Liars_Club",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1499665766l/14241.jpg",
     "alt": "The Liars' Club by Mary Karr"
   },
   {
+    "bookId": "61024750",
+    "title": "Sprawy, na które przyszedł czas",
+    "author": "Petra Soukupová",
+    "url": "https://www.goodreads.com/book/show/61024750-sprawy-na-kt-re-przyszed-czas",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1651570149l/61024750._SY475_.jpg",
     "alt": "Sprawy, na które przyszedł czas by Petra Soukupová"
   },
   {
+    "bookId": "7675937",
+    "title": "Kristin Lavransdatter, III",
+    "author": "Sigrid Undset",
+    "url": "https://www.goodreads.com/book/show/7675937-kristin-lavransdatter-iii",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1467465973l/7675937.jpg",
     "alt": "Kristin Lavransdatter, III by Sigrid Undset"
   },
   {
+    "bookId": "217735401",
+    "title": "Klub dziwnych dzieci",
+    "author": "Petra Soukupová",
+    "url": "https://www.goodreads.com/book/show/217735401-klub-dziwnych-dzieci",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1724073465l/217735401._SX318_.jpg",
     "alt": "Klub dziwnych dzieci by Petra Soukupová"
   },
   {
+    "bookId": "240305264",
+    "title": "Zawsze jest ktoś",
+    "author": "Petra Soukupová",
+    "url": "https://www.goodreads.com/book/show/240305264-zawsze-jest-kto",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1755513913l/240305264._SY475_.jpg",
     "alt": "Zawsze jest ktoś by Petra Soukupová"
   },
   {
+    "bookId": "32079398",
+    "title": "Ja, Olga Hepnarová",
+    "author": "Roman Cílek",
+    "url": "https://www.goodreads.com/book/show/32079398-ja-olga-hepnarov",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1487583968l/32079398._SX318_.jpg",
     "alt": "Ja, Olga Hepnarová by Roman Cílek"
   },
   {
+    "bookId": "10596544",
+    "title": "An Infamous Proposal",
+    "author": "Joan Smith",
+    "url": "https://www.goodreads.com/book/show/10596544-an-infamous-proposal",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1677801110l/10596544._SX318_.jpg",
     "alt": "An Infamous Proposal by Joan Smith"
   },
   {
+    "bookId": "9579700",
+    "title": "The Mystery of Mrs Blencarrow",
+    "author": "Mrs. Oliphant",
+    "url": "https://www.goodreads.com/book/show/9579700-the-mystery-of-mrs-blencarrow",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1314973480l/9579700.jpg",
     "alt": "The Mystery of Mrs Blencarrow by Mrs. Oliphant"
   },
   {
+    "bookId": "3529565",
+    "title": "A Cry of Angels",
+    "author": "Jeff Fields",
+    "url": "https://www.goodreads.com/book/show/3529565-a-cry-of-angels",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1424396391l/3529565.jpg",
     "alt": "A Cry of Angels by Jeff Fields"
   },
   {
+    "bookId": "311096",
+    "title": "The Reluctant Widow",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/311096.The_Reluctant_Widow",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1327943029l/311096.jpg",
     "alt": "The Reluctant Widow by Georgette Heyer"
   },
   {
+    "bookId": "54442645",
+    "title": "The Optimist's Daughter",
+    "author": "Eudora Welty",
+    "url": "https://www.goodreads.com/book/show/54442645-the-optimist-s-daughter",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1594217676l/54442645._SY475_.jpg",
     "alt": "The Optimist's Daughter by Eudora Welty"
   },
   {
+    "bookId": "1983780",
+    "title": "The Friendly Young Ladies",
+    "author": "Mary Renault",
+    "url": "https://www.goodreads.com/book/show/1983780.The_Friendly_Young_Ladies",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1318795921l/1983780.jpg",
     "alt": "The Friendly Young Ladies by Mary Renault"
   },
   {
+    "bookId": "19131982",
+    "title": "Soul Music",
+    "author": "Terry Pratchett",
+    "url": "https://www.goodreads.com/book/show/19131982-soul-music",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1729447064l/19131982.jpg",
     "alt": "Soul Music by Terry Pratchett"
   },
   {
+    "bookId": "14201",
+    "title": "Jonathan Strange & Mr Norrell",
+    "author": "Susanna Clarke",
+    "url": "https://www.goodreads.com/book/show/14201.Jonathan_Strange_Mr_Norrell",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1743119988l/14201._SY475_.jpg",
     "alt": "Jonathan Strange & Mr Norrell by Susanna Clarke"
   },
   {
+    "bookId": "6370612",
+    "title": "Look at the Birdie",
+    "author": "Kurt Vonnegut Jr.",
+    "url": "https://www.goodreads.com/book/show/6370612-look-at-the-birdie",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320454945l/6370612.jpg",
     "alt": "Look at the Birdie by Kurt Vonnegut Jr."
   },
   {
+    "bookId": "240581511",
+    "title": "Hot for Slayer",
+    "author": "Ali Hazelwood",
+    "url": "https://www.goodreads.com/book/show/240581511-hot-for-slayer",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1756061884l/240581511._SY475_.jpg",
     "alt": "Hot for Slayer by Ali Hazelwood"
   },
   {
+    "bookId": "32823889",
+    "title": "Podróżowanie z Beniaminem",
+    "author": "Martin Vopěnka",
+    "url": "https://www.goodreads.com/book/show/32823889-podr-owanie-z-beniaminem",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1530397147l/32823889._SY475_.jpg",
     "alt": "Podróżowanie z Beniaminem by Martin Vopěnka"
   },
   {
+    "bookId": "208931300",
+    "title": "Intermezzo",
+    "author": "Sally Rooney",
+    "url": "https://www.goodreads.com/book/show/208931300-intermezzo",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1716387455l/208931300._SY475_.jpg",
     "alt": "Intermezzo by Sally Rooney"
   },
   {
+    "bookId": "51791252",
+    "title": "The Vanishing Half",
+    "author": "Brit Bennett",
+    "url": "https://www.goodreads.com/book/show/51791252-the-vanishing-half",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1577090827l/51791252._SX318_SY475_.jpg",
     "alt": "The Vanishing Half by Brit Bennett"
   },
   {
+    "bookId": "75555793",
+    "title": "Beautiful World, Where Are You",
+    "author": "Sally Rooney",
+    "url": "https://www.goodreads.com/book/show/75555793-beautiful-world-where-are-you",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1672783505l/75555793._SY475_.jpg",
     "alt": "Beautiful World, Where Are You by Sally Rooney"
   },
   {
+    "bookId": "59013357",
+    "title": "Śmierć pięknych saren",
+    "author": "Ota Pavel",
+    "url": "https://www.goodreads.com/book/show/59013357-mier-pi-knych-saren",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1633350102l/59013357._SY475_.jpg",
     "alt": "Śmierć pięknych saren by Ota Pavel"
   },
   {
+    "bookId": "9792287",
+    "title": "The Rose Garden",
+    "author": "Susanna Kearsley",
+    "url": "https://www.goodreads.com/book/show/9792287-the-rose-garden",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1327951839l/9792287.jpg",
     "alt": "The Rose Garden by Susanna Kearsley"
   },
   {
+    "bookId": "50272752",
+    "title": "Anxious People",
+    "author": "Fredrik Backman",
+    "url": "https://www.goodreads.com/book/show/50272752-anxious-people",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1620425700l/50272752._SY475_.jpg",
     "alt": "Anxious People by Fredrik Backman"
   },
   {
+    "bookId": "548441",
+    "title": "To Dream of Love",
+    "author": "Marion Chesney",
+    "url": "https://www.goodreads.com/book/show/548441.To_Dream_of_Love",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761595447l/548441.jpg",
     "alt": "To Dream of Love by Marion Chesney"
   },
   {
+    "bookId": "59698661",
+    "title": "Puchar od Pana Boga",
+    "author": "Ota Pavel",
+    "url": "https://www.goodreads.com/book/show/59698661-puchar-od-pana-boga",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1638179528l/59698661._SY475_.jpg",
     "alt": "Puchar od Pana Boga by Ota Pavel"
   },
   {
+    "bookId": "816445",
+    "title": "The Absolute at Large",
+    "author": "Karel Čapek",
+    "url": "https://www.goodreads.com/book/show/816445.The_Absolute_at_Large",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328819033l/816445.jpg",
     "alt": "The Absolute at Large by Karel Čapek"
   },
   {
+    "bookId": "605666",
+    "title": "The Priory",
+    "author": "Dorothy Whipple",
+    "url": "https://www.goodreads.com/book/show/605666.The_Priory",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1388849938l/605666.jpg",
     "alt": "The Priory by Dorothy Whipple"
   },
   {
+    "bookId": "311124",
+    "title": "Detection Unlimited",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/311124.Detection_Unlimited",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320518445l/311124.jpg",
     "alt": "Detection Unlimited by Georgette Heyer"
   },
   {
+    "bookId": "1876673",
+    "title": "Pożegnanie z Marią",
+    "author": "Tadeusz Borowski",
+    "url": "https://www.goodreads.com/book/show/1876673.Po_egnanie_z_Mari_",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1642256576l/1876673.jpg",
     "alt": "Pożegnanie z Marią by Tadeusz Borowski"
   },
   {
+    "bookId": "52255586",
+    "title": "A Thousand Moons",
+    "author": "Sebastian Barry",
+    "url": "https://www.goodreads.com/book/show/52255586-a-thousand-moons",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1566404592l/52255586._SX318_SY475_.jpg",
     "alt": "A Thousand Moons by Sebastian Barry"
   },
   {
+    "bookId": "127073559",
+    "title": "Ten się śmieje, kto ma zęby",
+    "author": "Zyta Rudzka",
+    "url": "https://www.goodreads.com/book/show/127073559-ten-si-mieje-kto-ma-z-by",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696061943l/127073559._SY475_.jpg",
     "alt": "Ten się śmieje, kto ma zęby by Zyta Rudzka"
   },
   {
+    "bookId": "51606",
+    "title": "Johnny Got His Gun",
+    "author": "Dalton Trumbo",
+    "url": "https://www.goodreads.com/book/show/51606.Johnny_Got_His_Gun",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386925458l/51606.jpg",
     "alt": "Johnny Got His Gun by Dalton Trumbo"
   },
   {
+    "bookId": "195873355",
+    "title": "Mykwa",
+    "author": "Zyta Rudzka",
+    "url": "https://www.goodreads.com/book/show/195873355-mykwa",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1691430602l/195873355._SY475_.jpg",
     "alt": "Mykwa by Zyta Rudzka"
   },
   {
+    "bookId": "228691356",
+    "title": "Problematic Summer Romance",
+    "author": "Ali Hazelwood",
+    "url": "https://www.goodreads.com/book/show/228691356-problematic-summer-romance",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1745430233l/228691356.jpg",
     "alt": "Problematic Summer Romance by Ali Hazelwood"
   },
   {
+    "bookId": "228256271",
+    "title": "Mate",
+    "author": "Ali Hazelwood",
+    "url": "https://www.goodreads.com/book/show/228256271-mate",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761312608l/228256271._SY475_.jpg",
     "alt": "Mate by Ali Hazelwood"
   },
   {
+    "bookId": "198902277",
+    "title": "The Wedding People",
+    "author": "Alison Espach",
+    "url": "https://www.goodreads.com/book/show/198902277-the-wedding-people",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1759683499l/198902277._SY475_.jpg",
     "alt": "The Wedding People by Alison Espach"
   },
   {
+    "bookId": "222754",
+    "title": "Indiscretion",
+    "author": "Jude Morgan",
+    "url": "https://www.goodreads.com/book/show/222754.Indiscretion",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1316137186l/222754.jpg",
     "alt": "Indiscretion by Jude Morgan"
   },
   {
+    "bookId": "6939939",
+    "title": "The Hand That First Held Mine",
+    "author": "Maggie O'Farrell",
+    "url": "https://www.goodreads.com/book/show/6939939-the-hand-that-first-held-mine",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1441937443l/6939939._SY475_.jpg",
     "alt": "The Hand That First Held Mine by Maggie O'Farrell"
   },
   {
+    "bookId": "61358640",
+    "title": "Old God's Time",
+    "author": "Sebastian Barry",
+    "url": "https://www.goodreads.com/book/show/61358640-old-god-s-time",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1656932401l/61358640.jpg",
     "alt": "Old God's Time by Sebastian Barry"
   },
   {
+    "bookId": "195990",
+    "title": "The Last September",
+    "author": "Elizabeth Bowen",
+    "url": "https://www.goodreads.com/book/show/195990.The_Last_September",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1504711869l/195990._SY475_.jpg",
     "alt": "The Last September by Elizabeth Bowen"
   },
   {
+    "bookId": "51704136",
+    "title": "Little Fires Everywhere",
+    "author": "Celeste Ng",
+    "url": "https://www.goodreads.com/book/show/51704136-little-fires-everywhere",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1582774355l/51704136.jpg",
     "alt": "Little Fires Everywhere by Celeste Ng"
   },
   {
+    "bookId": "38372420",
+    "title": "The Emperor of Portugallia",
+    "author": "Selma Lagerlöf",
+    "url": "https://www.goodreads.com/book/show/38372420-the-emperor-of-portugallia",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1527410788l/38372420.jpg",
     "alt": "The Emperor of Portugallia by Selma Lagerlöf"
   },
   {
+    "bookId": "59220158",
+    "title": "Wieczny Grunwald. Powieść zza końca czasów",
+    "author": "Szczepan Twardoch",
+    "url": "https://www.goodreads.com/book/show/59220158-wieczny-grunwald-powie-zza-ko-ca-czas-w",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1633422832l/59220158._SX318_.jpg",
     "alt": "Wieczny Grunwald. Powieść zza końca czasów by Szczepan Twardoch"
   },
   {
+    "bookId": "50254145",
+    "title": "Osiem",
+    "author": "Radka Třeštíková",
+    "url": "https://www.goodreads.com/book/show/50254145-osiem",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1577998749l/50254145.jpg",
     "alt": "Osiem by Radka Třeštíková"
   },
   {
+    "bookId": "10220",
+    "title": "Death in the Andamans",
+    "author": "M.M. Kaye",
+    "url": "https://www.goodreads.com/book/show/10220.Death_in_the_Andamans",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1392090820l/10220.jpg",
     "alt": "Death in the Andamans by M.M. Kaye"
   },
   {
+    "bookId": "17307203",
+    "title": "The Grand Sophy",
+    "author": "Georgette Heyer",
+    "url": "https://www.goodreads.com/book/show/17307203-the-grand-sophy",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1382352498l/17307203.jpg",
     "alt": "The Grand Sophy by Georgette Heyer"
   },
   {
+    "bookId": "1767667",
+    "title": "Lady Jane",
+    "author": "Norma Lee Clark",
+    "url": "https://www.goodreads.com/book/show/1767667.Lady_Jane",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1261893364l/1767667.jpg",
     "alt": "Lady Jane by Norma Lee Clark"
   },
   {
+    "bookId": "9634554",
+    "title": "Forget the Glory",
+    "author": "Emma Drummond",
+    "url": "https://www.goodreads.com/book/show/9634554-forget-the-glory",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1288726388l/9634554.jpg",
     "alt": "Forget the Glory by Emma Drummond"
   },
   {
+    "bookId": "9634336",
+    "title": "Beyond All Frontiers",
+    "author": "Emma Drummond",
+    "url": "https://www.goodreads.com/book/show/9634336-beyond-all-frontiers",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1394050005l/9634336.jpg",
     "alt": "Beyond All Frontiers by Emma Drummond"
   },
   {
+    "bookId": "2109213",
+    "title": "A Captive Freedom",
+    "author": "Emma Drummond",
+    "url": "https://www.goodreads.com/book/show/2109213.A_Captive_Freedom",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1433507607l/2109213._SY475_.jpg",
     "alt": "A Captive Freedom by Emma Drummond"
   },
   {
+    "bookId": "23507961",
+    "title": "Aunt Sass",
+    "author": "P.L. Travers",
+    "url": "https://www.goodreads.com/book/show/23507961-aunt-sass",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1415265812l/23507961.jpg",
     "alt": "Aunt Sass by P.L. Travers"
   },
   {
+    "bookId": "18593020",
+    "title": "Christmas at High Rising",
+    "author": "Angela Thirkell",
+    "url": "https://www.goodreads.com/book/show/18593020-christmas-at-high-rising",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1448102589l/18593020.jpg",
     "alt": "Christmas at High Rising by Angela Thirkell"
   },
   {
+    "bookId": "884288",
+    "title": "Interesting Times",
+    "author": "Terry Pratchett",
+    "url": "https://www.goodreads.com/book/show/884288.Interesting_Times",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1430881376l/884288.jpg",
     "alt": "Interesting Times by Terry Pratchett"
   },
   {
+    "bookId": "516243",
+    "title": "An Improper Proposal",
+    "author": "Patricia Cabot",
+    "url": "https://www.goodreads.com/book/show/516243.An_Improper_Proposal",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1312041461l/516243.jpg",
     "alt": "An Improper Proposal by Patricia Cabot"
   },
   {
+    "bookId": "32424216",
+    "title": "The Sugar House",
+    "author": "Antonia White",
+    "url": "https://www.goodreads.com/book/show/32424216-the-sugar-house",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1475538948l/32424216._SY475_.jpg",
     "alt": "The Sugar House by Antonia White"
   },
   {
+    "bookId": "17908254",
+    "title": "Berlin, późne lato",
+    "author": "Grzegorz Kozera",
+    "url": "https://www.goodreads.com/book/show/17908254-berlin-p-ne-lato",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1368280112l/17908254.jpg",
     "alt": "Berlin, późne lato by Grzegorz Kozera"
   },
   {
+    "bookId": "216825549",
+    "title": "2025 on Goodreads",
+    "author": "Various",
+    "url": "https://www.goodreads.com/book/show/216825549-2025-on-goodreads",
     "src": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1721895416l/216825549.jpg",
     "alt": "2025 on Goodreads by Various"
   }
