@@ -13,27 +13,40 @@
     }
     .grid-okladek a {
       display: block;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      padding: 2px;
+      transition: transform 0.2s;
+    }
+    .grid-okladek a:hover {
+      transform: scale(1.05);
     }
     .grid-okladek img {
       width: 100%;
       height: auto;
       box-shadow: 0 2px 5px rgba(0,0,0,0.2);
       border-radius: 4px;
-      transition: transform 0.2s;
       display: block;
     }
-    .grid-okladek a:hover img {
-      transform: scale(1.05);
-    }
-    body {
-    background-image: radial-gradient(at 9.2% 73.7%, #f8d6a1 0px, transparent 50%),
-    radial-gradient(at 92.3% 7.6%, #dcb57e 0px, transparent 50%);
-    background-repeat: no-repeat;
-}
 
-h1 {text-align:center; font-size:50px;}
-@media (max-width:1600px) {h1 {font-size: 40px;}}
-@media (max-width:600px) {h1 {font-size: 30px;}}
+    /* Ramki wg oceny */
+    .grid-okladek a[data-rating="5"] { border-color: #e6b800; }  /* złoty */
+    .grid-okladek a[data-rating="4"] { border-color: #2e8b57; }  /* zielony */
+    .grid-okladek a[data-rating="3"] { border-color: #1e90ff; }  /* niebieski */
+    .grid-okladek a[data-rating="2"] { border-color: #ff8c00; }  /* pomarańczowy */
+    .grid-okladek a[data-rating="1"] { border-color: #dc143c; }  /* czerwony */
+    .grid-okladek a[data-rating="0"],
+    .grid-okladek a:not([data-rating]) { border-color: #cccccc; } /* szary */
+
+    body {
+      background-image: radial-gradient(at 9.2% 73.7%, #f8d6a1 0px, transparent 50%),
+      radial-gradient(at 92.3% 7.6%, #dcb57e 0px, transparent 50%);
+      background-repeat: no-repeat;
+    }
+
+    h1 {text-align:center; font-size:50px;}
+    @media (max-width:1600px) {h1 {font-size: 40px;}}
+    @media (max-width:600px) {h1 {font-size: 30px;}}
   </style>
 </head>
 <body>
@@ -56,7 +69,8 @@ h1 {text-align:center; font-size:50px;}
           a.href = k.url;
           a.target = '_blank';
           a.rel = 'noopener noreferrer';
-          a.title = `${k.title} — ${k.author}`;
+          a.title = `${k.title} — ${k.author}${k.rating ? ` (${k.rating}★)` : ''}`;
+          if (k.rating != null) a.dataset.rating = String(k.rating);
 
           const img = document.createElement('img');
           img.src = k.src;
