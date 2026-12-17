@@ -222,14 +222,26 @@
   font-size: 14px;
   margin: 5px 0 10px;
 }
+    /* Pasek tagów — mniejszy font, zawijanie */
+#filtry-tagow button {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 14px;
+}
+#filtry-tagow {
+  max-height: 220px;
+  overflow-y: auto;
+  padding-bottom: 5px;
+}
     
   </style>
 </head>
 <body>
 
- <h1>Książki przeczytane w 2025 roku</h1>
+<h1>Książki przeczytane w 2025 roku</h1>
 
 <div class="filtry" id="filtry"></div>
+<div class="filtry" id="filtry-tagow"></div>
 <div id="info-filtr" style="text-align:center; color:#51351F; font-size:14px; margin-bottom:5px;"></div>
 
 <div id="kontener-okladek" class="grid-okladek"></div>
@@ -243,14 +255,12 @@
   </div>
 
 <script>
-  // "Dec 29, 2025" -> timestamp (ms) lub 0
   function parseDate(s) {
     if (!s) return 0;
     const t = Date.parse(s);
     return isNaN(t) ? 0 : t;
   }
 
-  // "Dec 29, 2025" -> "29.12.2025"
   function formatDate(s) {
     if (!s) return "";
     const t = Date.parse(s);
@@ -269,6 +279,17 @@
   let wszystkie = [];
   let aktualnyFiltr = "all";     // "all" | "1".."5"
   let aktualnyTag = null;         // null | "nazwa-tagu"
+
+  // NOWE: zbierz wszystkie unikalne tagi z danych, posortowane alfabetycznie
+  function zbierzTagi() {
+    const set = new Set();
+    wszystkie.forEach(k => {
+      if (Array.isArray(k.shelves)) {
+        k.shelves.forEach(t => { if (t) set.add(t); });
+      }
+    });
+    return [...set].sort((a, b) => a.localeCompare(b, "pl"));
+  }
 
   function renderuj() {
     const kontener = document.getElementById('kontener-okladek');
@@ -303,7 +324,6 @@
       kontener.appendChild(a);
     });
 
-    // informacja o liczbie wyników
     const info = document.getElementById('info-filtr');
     if (info) {
       const czesci = [];
@@ -315,6 +335,7 @@
     }
   }
 
+  // filtr ocen (jak wcześniej)
   function zbudujFiltry() {
     const pasek = document.getElementById('filtry');
     const opcje = [
@@ -341,6 +362,42 @@
     });
   }
 
+  // NOWE: filtr tagów — wszystkie unikalne tagi z danych
+  function zbudujFiltryTagow() {
+    const pasek = document.getElementById('filtry-tagow');
+    if (!pasek) return;
+    const tagi = zbierzTagi();
+    pasek.innerHTML = '';
+
+    // przycisk "Wszystkie tagi"
+    const bAll = document.createElement('button');
+    bAll.textContent = "Wszystkie tagi";
+    bAll.dataset.tag = "";
+    if (aktualnyTag === null) bAll.classList.add('active');
+    bAll.addEventListener('click', () => {
+      aktualnyTag = null;
+      [...pasek.children].forEach(c => c.classList.remove('active'));
+      bAll.classList.add('active');
+      renderuj();
+    });
+    pasek.appendChild(bAll);
+
+    // przyciski dla każdego tagu
+    tagi.forEach(tag => {
+      const b = document.createElement('button');
+      b.textContent = tag;
+      b.dataset.tag = tag;
+      if (aktualnyTag === tag) b.classList.add('active');
+      b.addEventListener('click', () => {
+        aktualnyTag = tag;
+        [...pasek.children].forEach(c => c.classList.remove('active'));
+        b.classList.add('active');
+        renderuj();
+      });
+      pasek.appendChild(b);
+    });
+  }
+
   function otworzModal(k) {
     const tresc = document.getElementById('modalTresc');
     const rating = Number(k.rating) || 0;
@@ -351,7 +408,6 @@
     if (k.datePub) polaDane.push(`<strong>Wydano:</strong> ${k.datePub}`);
     if (k.avgRating) polaDane.push(`<strong>Średnia ocena na Goodreads:</strong> ${k.avgRating} (${k.numRatings || 0} ocen)`);
 
-    // Tagi jako klikalne przyciski
     const polki = (k.shelves && k.shelves.length)
       ? `<div style="margin-top:8px;"><strong>Moje tagi:</strong><div class="modal-półki">${k.shelves.map(s =>
           `<span class="tag-klik" data-tag="${s}" title="Pokaż książki z tym tagiem">${s}</span>`
@@ -385,11 +441,17 @@
       ${link}
     `;
 
-    // podepnij kliknięcia tagów
     tresc.querySelectorAll('.tag-klik').forEach(el => {
       el.addEventListener('click', () => {
         aktualnyTag = el.dataset.tag;
         zamknijModal();
+        // zaktualizuj aktywny przycisk w pasku tagów
+        const pasek = document.getElementById('filtry-tagow');
+        if (pasek) {
+          [...pasek.children].forEach(c => {
+            c.classList.toggle('active', c.dataset.tag === aktualnyTag);
+          });
+        }
         renderuj();
       });
     });
@@ -424,6 +486,7 @@
       });
 
       zbudujFiltry();
+      zbudujFiltryTagow();   // NOWE
       renderuj();
     } catch (e) {
       kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
