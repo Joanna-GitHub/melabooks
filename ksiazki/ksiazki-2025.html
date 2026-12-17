@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Moje okładki 2025</title>
+  <title>Książki przeczytane w 2025</title>
   <style>
     .grid-okladek {
       display: grid;
@@ -25,11 +25,20 @@
     .grid-okladek a:hover img {
       transform: scale(1.05);
     }
+    body {
+    background-image: radial-gradient(at 9.2% 73.7%, #f8d6a1 0px, transparent 50%),
+    radial-gradient(at 92.3% 7.6%, #dcb57e 0px, transparent 50%);
+    background-repeat: no-repeat;
+}
+
+h1 {text-align:center; font-size:50px;}
+@media (max-width:1600px) {h1 {font-size: 40px;}}
+@media (max-width:600px) {h1 {font-size: 30px;}}
   </style>
 </head>
 <body>
 
-  <h1>Moje okładki z 2025 roku</h1>
+  <h1>Książki przeczytane w 2025 roku</h1>
 
   <div id="kontener-okladek" class="grid-okladek"></div>
 
