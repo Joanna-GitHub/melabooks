@@ -37,8 +37,8 @@
     async function wczytajOkladki() {
       const kontener = document.getElementById('kontener-okladek');
       try {
-        const res = await fetch('okladki.json');
-        if (!res.ok) throw new Error('Nie udało się wczytać okladki.json');
+        const res = await fetch('okladki-2025.json');
+        if (!res.ok) throw new Error('Nie udało się wczytać okladki-2025.json');
         const okladki = await res.json();
 
         kontener.innerHTML = '';
