@@ -1,55 +1,68 @@
-<div id="kontener-okladek" class="grid-okladek"></div>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moje okładki 2025</title>
+  <style>
+    .grid-okladek {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .grid-okladek a {
+      display: block;
+    }
+    .grid-okladek img {
+      width: 100%;
+      height: auto;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      border-radius: 4px;
+      transition: transform 0.2s;
+      display: block;
+    }
+    .grid-okladek a:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
 
-<style>
-  .grid-okladek {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-    gap: 15px;
-    padding: 20px;
-  }
-  .grid-okladek a {
-    display: block;
-  }
-  .grid-okladek img {
-    width: 100%;
-    height: auto;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-    border-radius: 4px;
-    transition: transform 0.2s;
-    display: block;
-  }
-  .grid-okladek a:hover img {
-    transform: scale(1.05);
-  }
-</style>
+  <h1>Moje okładki z 2025 roku</h1>
 
-<script>
-async function wczytajOkladki() {
-  const kontener = document.getElementById('kontener-okladek');
-  try {
-    const res = await fetch('okladki.json');
-    if (!res.ok) throw new Error('Nie udało się wczytać okladki.json');
-    const okladki = await res.json();
+  <div id="kontener-okladek" class="grid-okladek"></div>
 
-    kontener.innerHTML = '';
-    okladki.forEach(k => {
-      const a = document.createElement('a');
-      a.href = k.url;
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      a.title = `${k.title} — ${k.author}`;
+  <script>
+    async function wczytajOkladki() {
+      const kontener = document.getElementById('kontener-okladek');
+      try {
+        const res = await fetch('okladki.json');
+        if (!res.ok) throw new Error('Nie udało się wczytać okladki.json');
+        const okladki = await res.json();
 
-      const img = document.createElement('img');
-      img.src = k.src;
-      img.alt = `${k.title} by ${k.author}`;
-      img.loading = 'lazy';
+        kontener.innerHTML = '';
+        okladki.forEach(k => {
+          const a = document.createElement('a');
+          a.href = k.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.title = `${k.title} — ${k.author}`;
 
-      a.appendChild(img);
-      kontener.appendChild(a);
-    });
-  } catch (e) {
-    kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
-  }
-}
-document.addEventListener('DOMContentLoaded', wczytajOkladki);
-</script>
+          const img = document.createElement('img');
+          img.src = k.src;
+          img.alt = `${k.title} by ${k.author}`;
+          img.loading = 'lazy';
+
+          a.appendChild(img);
+          kontener.appendChild(a);
+        });
+      } catch (e) {
+        kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
+      }
+    }
+    document.addEventListener('DOMContentLoaded', wczytajOkladki);
+  </script>
+
+</body>
+</html>
