@@ -55,40 +55,54 @@
 
   <div id="kontener-okladek" class="grid-okladek"></div>
 
-  <script>
-    async function wczytajOkladki() {
-      const kontener = document.getElementById('kontener-okladek');
-      try {
-        const res = await fetch('ksiazki-2025.json');
-        if (!res.ok) throw new Error('Nie udało się wczytać ksiazki-2025.json');
-        const okladki = await res.json();
+ <script>
+  // "Dec 29, 2025" -> timestamp (ms) lub 0, jeśli brak/inny format
+  function parseDate(s) {
+    if (!s) return 0;
+    const t = Date.parse(s);
+    return isNaN(t) ? 0 : t;
+  }
 
-        kontener.innerHTML = '';
-        okladki.forEach(k => {
-          // pomiń rekordy bez okładki (np. "2025 on Goodreads" bez src)
-          if (!k.cover && !k.src) return;
+  async function wczytajOkladki() {
+    const kontener = document.getElementById('kontener-okladek');
+    try {
+      const res = await fetch('ksiazki-2025.json');
+      if (!res.ok) throw new Error('Nie udało się wczytać ksiazki-2025.json');
+      const okladki = await res.json();
 
-          const a = document.createElement('a');
-          a.href = k.url;
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-          a.title = `${k.title || ''} — ${k.author || ''}${k.rating ? ` (${k.rating}★)` : ''}`;
-          if (k.rating != null) a.dataset.rating = String(k.rating);
+      // Sortowanie: rating malejąco, potem dateRead malejąco (najnowsze pierwsze)
+      okladki.sort((a, b) => {
+        const ra = a.rating ?? -1;
+        const rb = b.rating ?? -1;
+        if (rb !== ra) return rb - ra;           // 5★ przed 4★ przed 3★ ...
+        return parseDate(b.dateRead) - parseDate(a.dateRead); // najnowsze pierwsze
+      });
 
-          const img = document.createElement('img');
-          img.src = k.cover || k.src;
-          img.alt = `${k.title || ''} by ${k.author || ''}`;
-          img.loading = 'lazy';
+      kontener.innerHTML = '';
+      okladki.forEach(k => {
+        if (!k.cover && !k.src) return;
 
-          a.appendChild(img);
-          kontener.appendChild(a);
-        });
-      } catch (e) {
-        kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
-      }
+        const a = document.createElement('a');
+        a.href = k.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.title = `${k.title || ''} — ${k.author || ''}${k.rating ? ` (${k.rating}★)` : ''}`;
+        if (k.rating != null) a.dataset.rating = String(k.rating);
+
+        const img = document.createElement('img');
+        img.src = k.cover || k.src;
+        img.alt = `${k.title || ''} by ${k.author || ''}`;
+        img.loading = 'lazy';
+
+        a.appendChild(img);
+        kontener.appendChild(a);
+      });
+    } catch (e) {
+      kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
     }
-    document.addEventListener('DOMContentLoaded', wczytajOkladki);
-  </script>
+  }
+  document.addEventListener('DOMContentLoaded', wczytajOkladki);
+</script>
 
 </body>
 </html>
