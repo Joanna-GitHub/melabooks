@@ -1,20 +1,71 @@
 <!DOCTYPE html>
-<html>
+<html lang="pl">
 <head>
-<link rel="stylesheet" href="css/ksiazki.css">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje okładki 2025</title>
+    <style>
+        .grid-okladek {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .grid-okladek img {
+            width: 100%;
+            height: auto;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            border-radius: 4px;
+            transition: transform 0.2s;
+        }
+        .grid-okladek img:hover {
+            transform: scale(1.05);
+        }
+        .loading { text-align: center; padding: 20px; }
+    </style>
 </head>
-
 <body>
 
-<section>
+    <h1>Moje okładki z 2025 roku</h1>
+    
+    <div id="kontener-okladek" class="grid-okladek">
+        <p class="loading">Ładowanie okładek...</p>
+    </div>
 
-<p>Szukam koncepcji/pomysłu na tę podstronę. Zapraszam ponownie.</p>
+    <script>
+        async function wczytajOkladki() {
+            const kontener = document.getElementById('kontener-okladek');
+            try {
+                const response = await fetch('okladki.json');
+                if (!response.ok) throw new Error('Nie udało się wczytać pliku JSON');
+                
+                const okladki = await response.json();
+                
+                if (okladki.length === 0) {
+                    kontener.innerHTML = '<p>Brak okładek do wyświetlenia.</p>';
+                    return;
+                }
 
-</section>
+                // Czyścimy kontener
+                kontener.innerHTML = '';
 
+                // Tworzymy elementy img dla każdej okładki
+                okladki.forEach(ksiazka => {
+                    const img = document.createElement('img');
+                    img.src = ksiazka.src;
+                    img.alt = ksiazka.alt;
+                    img.loading = 'lazy'; // Dobre dla wydajności przy wielu obrazkach
+                    kontener.appendChild(img);
+                });
 
-<script src="js/ksiazki.js"></script>
+            } catch (error) {
+                console.error('Błąd:', error);
+                kontener.innerHTML = `<p>Wystąpił błąd podczas wczytywania okładek: ${error.message}</p>`;
+            }
+        }
+
+        // Uruchom po załadowaniu strony
+        document.addEventListener('DOMContentLoaded', wczytajOkladki);
+    </script>
 </body>
-
 </html>
