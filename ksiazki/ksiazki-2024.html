@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Książki przeczytane w 2024</title>
+  <style>
+    .grid-okladek {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .grid-okladek a {
+      display: block;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      padding: 2px;
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+    .grid-okladek a:hover {
+      transform: scale(1.05);
+    }
+    .grid-okladek img {
+      width: 100%;
+      height: auto;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      border-radius: 4px;
+      display: block;
+    }
+
+    /* Ramki wg oceny */
+    .grid-okladek a[data-rating="5"] { border-color: #281608; }
+    .grid-okladek a[data-rating="4"] { border-color: #51351F; }
+    .grid-okladek a[data-rating="3"] { border-color: #805A3B; }
+    .grid-okladek a[data-rating="2"] { border-color: #B18A67; }
+    .grid-okladek a[data-rating="1"] { border-color: #D8BFA5; }
+    .grid-okladek a[data-rating="0"],
+    .grid-okladek a:not([data-rating]) { border-color: #cccccc; }
+
+    body {
+      background-image: radial-gradient(at 9.2% 73.7%, #f8d6a1 0px, transparent 50%),
+      radial-gradient(at 92.3% 7.6%, #dcb57e 0px, transparent 50%);
+      background-repeat: no-repeat;
+    }
+
+    h1 {text-align:center; font-size:50px;}
+    @media (max-width:1600px) {h1 {font-size: 40px;}}
+    @media (max-width:600px) {h1 {font-size: 30px;}}
+
+    /* Pasek filtrów */
+    .filtry {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      padding: 0 20px 10px;
+    }
+    .filtry button {
+      background: #fff8ee;
+      border: 2px solid #805A3B;
+      color: #281608;
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .filtry button:hover {
+      background: #805A3B;
+      color: #fff8ee;
+    }
+    .filtry button.active {
+      background: #281608;
+      color: #fff8ee;
+      border-color: #281608;
+    }
+
+    /* Modal */
+    .modal-tlo {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-tlo.otwarty {
+      display: flex;
+    }
+    .modal {
+      background: #fffaf3;
+      color: #281608;
+      max-width: 700px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 10px;
+      padding: 25px;
+      position: relative;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+      font-family: Georgia, serif;
+    }
+    .modal-zamknij {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      background: none;
+      border: none;
+      font-size: 28px;
+      cursor: pointer;
+      color: #805A3B;
+      line-height: 1;
+    }
+    .modal-zamknij:hover { color: #281608; }
+
+    .modal-naglowek {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 15px;
+    }
+    .modal-okladka {
+      flex-shrink: 0;
+    }
+    .modal-okladka img {
+      width: 120px;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    }
+    .modal-meta h2 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      line-height: 1.2;
+    }
+    .modal-meta .autor {
+      font-style: italic;
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+    .modal-meta .ocena {
+      font-size: 22px;
+      color: #e6b800;
+      letter-spacing: 1px;
+    }
+    .modal-meta .ocena .pusta { color: #ccc; }
+
+    .modal-dane {
+      margin: 15px 0;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .modal-dane strong {
+      color: #51351F;
+    }
+    .modal-recenzja {
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid #e0d3c0;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .modal-recenzja h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: #51351F;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .modal-recenzja a {
+      color: #805A3B;
+      text-decoration: underline;
+    }
+    .modal-link {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 8px 16px;
+      background: #281608;
+      color: #fff8ee;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .modal-link:hover { background: #51351F; }
+
+    .modal-półki {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    .modal-półki span {
+      background: #f0e4d4;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 12px;
+    }
+
+    /* Tagi jako klikalne przyciski */
+.modal-półki span.tag-klik {
+  background: #f0e4d4;
+  border-radius: 4px;
+  padding: 3px 9px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  border: 1px solid transparent;
+}
+.modal-półki span.tag-klik:hover {
+  background: #805A3B;
+  color: #fff8ee;
+  border-color: #51351F;
+}
+
+/* Pasek aktywnego filtra (opcjonalnie) */
+#info-filtr {
+  text-align: center;
+  color: #51351F;
+  font-size: 14px;
+  margin: 5px 0 10px;
+}
+    /* Pasek tagów — mniejszy font, zawijanie */
+#filtry-tagow button {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 14px;
+}
+#filtry-tagow {
+  max-height: 150px;
+  overflow-y: auto;
+  padding-bottom: 5px;
+  box-shadow: inset 0px 0 18px -5px #281608; 
+  padding:15px 0px;
+}
+    
+  </style>
+</head>
+<body>
+
+<h1>Książki przeczytane w 2024 roku</h1>
+
+<div class="filtry" id="filtry"></div>
+<div class="filtry" id="filtry-tagow"></div>
+<div id="info-filtr" style="text-align:center; color:#51351F; font-size:14px; margin-bottom:5px;"></div>
+
+<div id="kontener-okladek" class="grid-okladek"></div>
+
+  <!-- Modal -->
+  <div class="modal-tlo" id="modalTlo">
+    <div class="modal" id="modal">
+      <button class="modal-zamknij" id="modalZamknij" aria-label="Zamknij">×</button>
+      <div id="modalTresc"></div>
+    </div>
+  </div>
+
+<script>
+  function parseDate(s) {
+    if (!s) return 0;
+    const t = Date.parse(s);
+    return isNaN(t) ? 0 : t;
+  }
+
+  function formatDate(s) {
+    if (!s) return "";
+    const t = Date.parse(s);
+    if (isNaN(t)) return s;
+    const d = new Date(t);
+    const dd = String(d.getDate()).padStart(2, "0");
+    const mm = String(d.getMonth() + 1).padStart(2, "0");
+    return `${dd}.${mm}.${d.getFullYear()}`;
+  }
+
+  function gwiazdki(rating) {
+    const r = Number(rating) || 0;
+    return "★".repeat(r) + '<span class="pusta">' + "★".repeat(5 - r) + "</span>";
+  }
+
+  let wszystkie = [];
+  let aktualnyFiltr = "all";     // "all" | "1".."5"
+  let aktualnyTag = null;         // null | "nazwa-tagu"
+
+  // NOWE: zbierz wszystkie unikalne tagi z danych, posortowane alfabetycznie
+  function zbierzTagi() {
+    const set = new Set();
+    wszystkie.forEach(k => {
+      if (Array.isArray(k.shelves)) {
+        k.shelves.forEach(t => { if (t) set.add(t); });
+      }
+    });
+    return [...set].sort((a, b) => a.localeCompare(b, "pl"));
+  }
+
+  function renderuj() {
+    const kontener = document.getElementById('kontener-okladek');
+    kontener.innerHTML = '';
+    let lista = wszystkie;
+
+    if (aktualnyFiltr !== "all") {
+      lista = lista.filter(k => Number(k.rating) === Number(aktualnyFiltr));
+    }
+    if (aktualnyTag) {
+      lista = lista.filter(k => Array.isArray(k.shelves) && k.shelves.includes(aktualnyTag));
+    }
+
+    lista.forEach(k => {
+      if (!k.cover && !k.src) return;
+
+      const a = document.createElement('a');
+      a.href = "#";
+      a.title = `${k.title || ''} — ${k.author || ''}${k.rating ? ` (${k.rating}★)` : ''}`;
+      if (k.rating != null) a.dataset.rating = String(k.rating);
+
+      const img = document.createElement('img');
+      img.src = k.cover || k.src;
+      img.alt = `${k.title || ''} by ${k.author || ''}`;
+      img.loading = 'lazy';
+
+      a.appendChild(img);
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        otworzModal(k);
+      });
+      kontener.appendChild(a);
+    });
+
+    const info = document.getElementById('info-filtr');
+    if (info) {
+      const czesci = [];
+      if (aktualnyFiltr !== "all") czesci.push(`${aktualnyFiltr}★`);
+      if (aktualnyTag) czesci.push(`tag: ${aktualnyTag}`);
+      info.textContent = czesci.length
+        ? `Filtr: ${czesci.join(" + ")} — ${lista.length} książek`
+        : `Wszystkie książki — ${lista.length}`;
+    }
+  }
+
+  // filtr ocen (jak wcześniej)
+  function zbudujFiltry() {
+    const pasek = document.getElementById('filtry');
+    const opcje = [
+      { label: "Wszystkie", wartosc: "all" },
+      { label: "5★", wartosc: "5" },
+      { label: "4★", wartosc: "4" },
+      { label: "3★", wartosc: "3" },
+      { label: "2★", wartosc: "2" },
+      { label: "1★", wartosc: "1" },
+    ];
+    pasek.innerHTML = '';
+    opcje.forEach(o => {
+      const b = document.createElement('button');
+      b.textContent = o.label;
+      b.dataset.wartosc = o.wartosc;
+      if (o.wartosc === aktualnyFiltr) b.classList.add('active');
+      b.addEventListener('click', () => {
+        aktualnyFiltr = o.wartosc;
+        [...pasek.children].forEach(c => c.classList.remove('active'));
+        b.classList.add('active');
+        renderuj();
+      });
+      pasek.appendChild(b);
+    });
+  }
+
+  // NOWE: filtr tagów — wszystkie unikalne tagi z danych
+  function zbudujFiltryTagow() {
+    const pasek = document.getElementById('filtry-tagow');
+    if (!pasek) return;
+    const tagi = zbierzTagi();
+    pasek.innerHTML = '';
+
+    // przycisk "Wszystkie tagi"
+    const bAll = document.createElement('button');
+    bAll.textContent = "Wszystkie tagi";
+    bAll.dataset.tag = "";
+    if (aktualnyTag === null) bAll.classList.add('active');
+    bAll.addEventListener('click', () => {
+      aktualnyTag = null;
+      [...pasek.children].forEach(c => c.classList.remove('active'));
+      bAll.classList.add('active');
+      renderuj();
+    });
+    pasek.appendChild(bAll);
+
+    // przyciski dla każdego tagu
+    tagi.forEach(tag => {
+      const b = document.createElement('button');
+      b.textContent = tag;
+      b.dataset.tag = tag;
+      if (aktualnyTag === tag) b.classList.add('active');
+      b.addEventListener('click', () => {
+        aktualnyTag = tag;
+        [...pasek.children].forEach(c => c.classList.remove('active'));
+        b.classList.add('active');
+        renderuj();
+      });
+      pasek.appendChild(b);
+    });
+  }
+
+  function otworzModal(k) {
+    const tresc = document.getElementById('modalTresc');
+    const rating = Number(k.rating) || 0;
+
+    const polaDane = [];
+    if (k.dateRead) polaDane.push(`<strong>Przeczytałam:</strong> ${formatDate(k.dateRead)}`);
+    if (k.numPages) polaDane.push(`<strong>Liczba stron:</strong> ${k.numPages}`);
+    if (k.datePub) polaDane.push(`<strong>Wydano:</strong> ${k.datePub}`);
+    if (k.avgRating) polaDane.push(`<strong>Średnia ocena na Goodreads:</strong> ${k.avgRating} (${k.numRatings || 0} ocen)`);
+
+    const polki = (k.shelves && k.shelves.length)
+      ? `<div style="margin-top:8px;"><strong>Moje tagi:</strong><div class="modal-półki">${k.shelves.map(s =>
+          `<span class="tag-klik" data-tag="${s}" title="Pokaż książki z tym tagiem">${s}</span>`
+        ).join('')}</div></div>`
+      : '';
+
+    const recenzja = k.reviewHtml
+      ? `<div class="modal-recenzja"><h3>Moja recenzja</h3>${k.reviewHtml}</div>`
+      : '';
+
+    const link = k.url
+      ? `<a class="modal-link" href="${k.url}" target="_blank" rel="noopener noreferrer">Zobacz książkę na Goodreads →</a>`
+      : '';
+
+    tresc.innerHTML = `
+      <div class="modal-naglowek">
+        <div class="modal-okladka">
+          <img src="${k.cover || k.src}" alt="${k.title || ''}">
+        </div>
+        <div class="modal-meta">
+          <h2>${k.title || ''}</h2>
+          <p class="autor">${k.author || ''}</p>
+          <div class="ocena" title="${rating} z 5">${gwiazdki(rating)}</div>
+        </div>
+      </div>
+      <div class="modal-dane">
+        ${polaDane.join('<br>')}
+        ${polki}
+      </div>
+      ${recenzja}
+      ${link}
+    `;
+
+    tresc.querySelectorAll('.tag-klik').forEach(el => {
+      el.addEventListener('click', () => {
+        aktualnyTag = el.dataset.tag;
+        zamknijModal();
+        // zaktualizuj aktywny przycisk w pasku tagów
+        const pasek = document.getElementById('filtry-tagow');
+        if (pasek) {
+          [...pasek.children].forEach(c => {
+            c.classList.toggle('active', c.dataset.tag === aktualnyTag);
+          });
+        }
+        renderuj();
+      });
+    });
+
+    document.getElementById('modalTlo').classList.add('otwarty');
+  }
+
+  function zamknijModal() {
+    document.getElementById('modalTlo').classList.remove('otwarty');
+  }
+
+  document.getElementById('modalZamknij').addEventListener('click', zamknijModal);
+  document.getElementById('modalTlo').addEventListener('click', (e) => {
+    if (e.target.id === 'modalTlo') zamknijModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') zamknijModal();
+  });
+
+  async function wczytajOkladki() {
+    const kontener = document.getElementById('kontener-okladek');
+    try {
+      const res = await fetch('ksiazki-2024.json');
+      if (!res.ok) throw new Error('Nie udało się wczytać ksiazki-2024.json');
+      wszystkie = await res.json();
+
+      wszystkie.sort((a, b) => {
+        const ra = a.rating ?? -1;
+        const rb = b.rating ?? -1;
+        if (rb !== ra) return rb - ra;
+        return parseDate(b.dateRead) - parseDate(a.dateRead);
+      });
+
+      zbudujFiltry();
+      zbudujFiltryTagow();   // NOWE
+      renderuj();
+    } catch (e) {
+      kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', wczytajOkladki);
+</script>
+
+</body>
+</html>
