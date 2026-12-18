@@ -236,9 +236,53 @@
   box-shadow: inset 0px 0 18px -5px #281608; 
   padding:15px 0px;
 }
+    .naglowek {
+  display: flex;
+  justify-content: flex-start;
+  padding: 12px 20px 0;
+}
+.naglowek nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+}
+.naglowek nav p {
+  margin: 0 6px 0 4px;
+  padding: 0;
+  color: #51351F;
+  font-size: 20px;
+  white-space: nowrap;
+  font-weight:600;
+}
+.naglowek a {
+  color: #281608;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 4px 12px;
+  border-radius: 16px;
+  transition: background 0.2s, color 0.2s;
+  font-weight:600;
+}
+.naglowek a:hover {
+  background: #805A3B;
+  color: #fff8ee;
+}
     
   </style>
 </head>
+
+  <header class="naglowek">
+  <nav>
+    <p>Wybierz rok:</p>
+    <a href="ksiazki-2024.html">2024</a>
+    <a href="ksiazki-2025.html">2025</a>
+    <!-- dodaj kolejne lata: -->
+    <!-- <a href="ksiazki-2026.html">2026</a> -->
+  </nav>
+</header>
+
 <body>
 
 <h1>Książki przeczytane w 2024 roku</h1>
