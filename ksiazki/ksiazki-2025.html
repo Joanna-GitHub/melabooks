@@ -237,7 +237,7 @@
   padding:15px 0px;
 }
 
-    .naglowek {
+.naglowek {
   display: flex;
   justify-content: center;
   padding: 12px 20px 0;
@@ -245,13 +245,22 @@
 .naglowek nav {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
   background: #fff8ee;
   border: 2px solid #805A3B;
   border-radius: 24px;
   padding: 6px 10px;
 }
-.naglowek a, .naglowek p {
+.naglowek nav p {
+  margin: 0 6px 0 4px;
+  padding: 0;
+  color: #51351F;
+  font-size: 15px;
+  font-style: italic;
+  white-space: nowrap;
+}
+.naglowek a {
   color: #281608;
   text-decoration: none;
   font-size: 15px;
@@ -268,7 +277,7 @@
 </head>
 <header class="naglowek">
   <nav>
-    <p>Książki przeczytane w roku</p>
+    <p>Wybierz rok:</p>
     <a href="ksiazki-2024.html">2024</a>
     <a href="ksiazki-2025.html">2025</a>
     <!-- dodaj kolejne lata: -->
