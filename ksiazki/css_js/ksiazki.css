@@ -1,0 +1,266 @@
+
+    .grid-okladek {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .grid-okladek a {
+      display: block;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      padding: 2px;
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+    .grid-okladek a:hover {
+      transform: scale(1.05);
+    }
+    .grid-okladek img {
+      width: 100%;
+      height: auto;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      border-radius: 4px;
+      display: block;
+    }
+
+    /* Ramki wg oceny */
+    .grid-okladek a[data-rating="5"] { border-color: #281608; }
+    .grid-okladek a[data-rating="4"] { border-color: #51351F; }
+    .grid-okladek a[data-rating="3"] { border-color: #805A3B; }
+    .grid-okladek a[data-rating="2"] { border-color: #B18A67; }
+    .grid-okladek a[data-rating="1"] { border-color: #D8BFA5; }
+    .grid-okladek a[data-rating="0"],
+    .grid-okladek a:not([data-rating]) { border-color: #cccccc; }
+
+    body {
+      background-image: radial-gradient(at 9.2% 73.7%, #f8d6a1 0px, transparent 50%),
+      radial-gradient(at 92.3% 7.6%, #dcb57e 0px, transparent 50%);
+      background-repeat: no-repeat;
+    }
+
+    h1 {text-align:center; font-size:50px;}
+    @media (max-width:1600px) {h1 {font-size: 40px;}}
+    @media (max-width:600px) {h1 {font-size: 30px;}}
+
+    /* Pasek filtrów */
+    .filtry {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      padding: 0 20px 10px;
+    }
+    .filtry button {
+      background: #fff8ee;
+      border: 2px solid #805A3B;
+      color: #281608;
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .filtry button:hover {
+      background: #805A3B;
+      color: #fff8ee;
+    }
+    .filtry button.active {
+      background: #281608;
+      color: #fff8ee;
+      border-color: #281608;
+    }
+
+    /* Modal */
+    .modal-tlo {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-tlo.otwarty {
+      display: flex;
+    }
+    .modal {
+      background: #fffaf3;
+      color: #281608;
+      max-width: 700px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 10px;
+      padding: 25px;
+      position: relative;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+      font-family: Georgia, serif;
+    }
+    .modal-zamknij {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      background: none;
+      border: none;
+      font-size: 28px;
+      cursor: pointer;
+      color: #805A3B;
+      line-height: 1;
+    }
+    .modal-zamknij:hover { color: #281608; }
+
+    .modal-naglowek {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 15px;
+    }
+    .modal-okladka {
+      flex-shrink: 0;
+    }
+    .modal-okladka img {
+      width: 120px;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    }
+    .modal-meta h2 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      line-height: 1.2;
+    }
+    .modal-meta .autor {
+      font-style: italic;
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+    .modal-meta .ocena {
+      font-size: 22px;
+      color: #e6b800;
+      letter-spacing: 1px;
+    }
+    .modal-meta .ocena .pusta { color: #ccc; }
+
+    .modal-dane {
+      margin: 15px 0;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .modal-dane strong {
+      color: #51351F;
+    }
+    .modal-recenzja {
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid #e0d3c0;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .modal-recenzja h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: #51351F;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .modal-recenzja a {
+      color: #805A3B;
+      text-decoration: underline;
+    }
+    .modal-link {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 8px 16px;
+      background: #281608;
+      color: #fff8ee;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .modal-link:hover { background: #51351F; }
+
+    .modal-półki {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    .modal-półki span {
+      background: #f0e4d4;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 12px;
+    }
+
+    /* Tagi jako klikalne przyciski */
+.modal-półki span.tag-klik {
+  background: #f0e4d4;
+  border-radius: 4px;
+  padding: 3px 9px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  border: 1px solid transparent;
+}
+.modal-półki span.tag-klik:hover {
+  background: #805A3B;
+  color: #fff8ee;
+  border-color: #51351F;
+}
+
+/* Pasek aktywnego filtra (opcjonalnie) */
+#info-filtr {
+  text-align: center;
+  color: #51351F;
+  font-size: 14px;
+  margin: 5px 0 10px;
+}
+    /* Pasek tagów — mniejszy font, zawijanie */
+#filtry-tagow button {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 14px;
+}
+#filtry-tagow {
+  max-height: 150px;
+  overflow-y: auto;
+  padding-bottom: 5px;
+  box-shadow: inset 0px 0 18px -5px #281608; 
+  padding:15px 0px;
+}
+
+.naglowek {
+  display: flex;
+  justify-content: flex-start;
+  padding: 12px 20px 0;
+}
+.naglowek nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+}
+.naglowek nav p {
+  margin: 0 6px 0 4px;
+  padding: 0;
+  color: #51351F;
+  font-size: 20px;
+  white-space: nowrap;
+  font-weight:600;
+}
+.naglowek a {
+  color: #281608;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 4px 12px;
+  border-radius: 16px;
+  transition: background 0.2s, color 0.2s;
+  font-weight:600;
+}
+.naglowek a:hover {
+  background: #805A3B;
+  color: #fff8ee;
+}
+    
