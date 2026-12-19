@@ -1,5 +1,6 @@
 // Lista lat — dodawaj kolejne, jeśli tworzysz nowe strony
-const LATA = [2024, 2025];
+(function() {
+  const LATA = [2024, 2025];
 
 // Który rok jest aktywny? Bierzemy z nazwy pliku (np. "ksiazki-2025.html" → 2025)
 function aktywnyRok() {
@@ -28,5 +29,8 @@ function zbudujHeader() {
     </nav>
   `;
 }
+  })();
 
 document.addEventListener("DOMContentLoaded", zbudujHeader);
+
+  
