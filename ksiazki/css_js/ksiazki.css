@@ -79,6 +79,63 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   padding: 0 6px 0 4px;
 }
 
+/* Rozwijane menu lat */
+.naglowek-lata {
+  position: relative;
+  display: inline-block;
+}
+.naglowek-lata summary {
+  cursor: pointer;
+  list-style: none;
+  color: #281608;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 16px;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+  user-select: none;
+}
+.naglowek-lata summary::-webkit-details-marker { display: none; } /* ukryj trójkąt w Safari */
+.naglowek-lata summary:hover,
+.naglowek-lata[open] summary {
+  background: #805A3B;
+  color: #fff8ee;
+}
+.naglowek-lata-lista {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 6px;
+  background: #fff8ee;
+  border: 2px solid #805A3B;
+  border-radius: 12px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 100px;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.naglowek-lata-lista a {
+  color: #281608;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.naglowek-lata-lista a:hover {
+  background: #805A3B;
+  color: #fff8ee;
+}
+.naglowek-lata-lista a.active {
+  background: #281608;
+  color: #fff8ee;
+}
+
 @media (max-width:1000px) {header#naglowek nav a, header#naglowek nav .naglowek-etykieta {font-size:16px;}}
 
 /* =========================================================
