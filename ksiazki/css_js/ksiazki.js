@@ -214,26 +214,35 @@
     if (e.key === 'Escape') zamknijModal();
   });
 
-  async function wczytajOkladki() {
-    const kontener = document.getElementById('kontener-okladek');
-    try {
-      const res = await fetch('ksiazki-2025.json');
-      if (!res.ok) throw new Error('Nie udało się wczytać ksiazki-2025.json');
-      wszystkie = await res.json();
+// Wyciąga rok z nazwy pliku: "ksiazki-2024.html" → "2024"
+function rokZeStrony() {
+  const m = location.pathname.match(/ksiazki-(\d{4})\.html/);
+  return m ? m[1] : null;
+}
 
-      wszystkie.sort((a, b) => {
-        const ra = a.rating ?? -1;
-        const rb = b.rating ?? -1;
-        if (rb !== ra) return rb - ra;
-        return parseDate(b.dateRead) - parseDate(a.dateRead);
-      });
+async function wczytajOkladki() {
+  const kontener = document.getElementById('kontener-okladek');
+  try {
+    const rok = rokZeStrony();
+    if (!rok) throw new Error('Nie mogę ustalić roku z adresu strony (oczekuję nazwy ksiazki-RRRR.html)');
 
-      zbudujFiltry();
-      zbudujFiltryTagow();   // NOWE
-      renderuj();
-    } catch (e) {
-      kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
-    }
+    const res = await fetch(`ksiazki-${rok}.json`);
+    if (!res.ok) throw new Error(`Nie udało się wczytać ksiazki-${rok}.json`);
+    wszystkie = await res.json();
+
+    wszystkie.sort((a, b) => {
+      const ra = a.rating ?? -1;
+      const rb = b.rating ?? -1;
+      if (rb !== ra) return rb - ra;
+      return parseDate(b.dateRead) - parseDate(a.dateRead);
+    });
+
+    zbudujFiltry();
+    zbudujFiltryTagow();
+    renderuj();
+  } catch (e) {
+    kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
   }
+}
 
   document.addEventListener('DOMContentLoaded', wczytajOkladki);
