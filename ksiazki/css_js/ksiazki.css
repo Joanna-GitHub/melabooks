@@ -137,7 +137,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   color: #fff8ee;
 }
 
-@media (max-width:1000px) {header#naglowek nav a, header#naglowek nav .naglowek-etykieta, header#naglowek nav .naglowek-lata summar {font-size:16px;}}
+@media (max-width:1000px) {header#naglowek nav a, header#naglowek nav .naglowek-etykieta, header#naglowek nav .naglowek-lata summary {font-size:16px;}}
 
 /* =========================================================
    SIATKA OKŁADEK
