@@ -31,12 +31,12 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   display: flex;
   align-items: center;
   gap: 20px;
-  padding: 12px 20px 12px;
+  padding: 12px 20px;
   margin: 0 auto;
-  box-sizing: border-box;
-  width: 100%;                    /* ← żeby nav zajął całą szerokość */
-  justify-content: space-between; 
-  background-color:#f8d6a1;
+  width: 100%;
+  box-sizing: border-box;       /* ← żeby padding nie wychodził poza 100% */
+  justify-content: space-between;
+  background-color: #f8d6a1;
 }
 
 .naglowek-logo {
@@ -49,13 +49,12 @@ p.norm-text, p.bigger-p {margin-top:60px;}
 }
 
 .naglowek nav {
+  flex: 1;                      /* ← zajmuje resztę szerokości po logo */
   display: flex;
-  flex: 1;  
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   padding: 6px 10px;
-  max-width: 1920px;
   justify-content: flex-start;
 }
 
@@ -102,9 +101,9 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   transition: background 0.2s, color 0.2s;
   white-space: nowrap;
   user-select: none;
-  line-height: 1; 
+  line-height: 1.4;             /* ← spójne z <a> (zamiast 1, które ściskało) */
 }
-.naglowek-lata summary::-webkit-details-marker { display: none; } /* ukryj trójkąt w Safari */
+.naglowek-lata summary::-webkit-details-marker { display: none; }
 .naglowek-lata summary:hover,
 .naglowek-lata[open] summary {
   background: #805A3B;
@@ -113,7 +112,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
 .naglowek-lata-lista {
   position: absolute;
   top: 100%;
-  left: 0;
+  right: 0;                     /* ← lista wyrównana do prawej (bo przycisk jest po prawej) */
   margin-top: 6px;
   background: #fff8ee;
   border: 2px solid #805A3B;
@@ -145,8 +144,13 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   color: #fff8ee;
 }
 
-@media (max-width:1000px) {header#naglowek nav a, header#naglowek nav .naglowek-etykieta, header#naglowek nav .naglowek-lata summary {font-size:16px;}}
-
+@media (max-width: 1000px) {
+  header#naglowek nav a,
+  header#naglowek nav .naglowek-etykieta,
+  header#naglowek nav .naglowek-lata summary {
+    font-size: 16px;
+  }
+}
 /* =========================================================
    SIATKA OKŁADEK
    ========================================================= */
