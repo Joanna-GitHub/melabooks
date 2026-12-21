@@ -1,5 +1,5 @@
 (function () {
-  const LATA = [2024, 2025];
+  const LATA = [2023, 2024, 2025];
 
   function aktywnyRok() {
     const m = location.pathname.match(/ksiazki-(\d{4})\.html/);
