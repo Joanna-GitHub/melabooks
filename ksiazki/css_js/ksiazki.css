@@ -34,6 +34,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   padding: 12px 20px;
   margin: 0 auto;
   width: 100%;
+  max-width: 1920px;            /* ← limit na cały header (logo + nav) */
   box-sizing: border-box;       /* ← żeby padding nie wychodził poza 100% */
   justify-content: space-between;
   background-color:#F3E6D3!important;
@@ -56,8 +57,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   gap: 6px;
   padding: 6px 10px;
   justify-content: flex-start;
-  max-width: 1920px;
-  margin: 0 auto;               /* ← wyśrodkowanie */
+  flex: 1;                      /* ← zajmuje resztę szerokości w .naglowek */
   width: 100%;                  /* ← żeby nav mógł się rozciągnąć do 1920px */
 }
 
