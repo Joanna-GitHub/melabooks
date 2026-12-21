@@ -33,6 +33,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   gap: 20px;
   padding: 12px 20px 12px;
   margin: 0 auto;
+  box-sizing: border-box;
   width: 100%;                    /* ← żeby nav zajął całą szerokość */
   justify-content: space-between; 
   background-color:#f8d6a1;
@@ -49,11 +50,13 @@ p.norm-text, p.bigger-p {margin-top:60px;}
 
 .naglowek nav {
   display: flex;
+  flex: 1;  
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   padding: 6px 10px;
   max-width: 1920px;
+  justify-content: flex-start;
 }
 
 .naglowek nav a {
@@ -86,6 +89,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
 .naglowek-lata {
   position: relative;
   display: inline-block;
+  margin-left: auto;            /* ← wypycha na prawo */
 }
 .naglowek-lata summary {
   cursor: pointer;
