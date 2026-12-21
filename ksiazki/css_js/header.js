@@ -19,7 +19,7 @@
     const homeCls = aktywny === null ? ' class="active"' : '';
 
     // Etykieta w <summary> — pokazuje aktywny rok albo "Wybierz rok"
-    const etykieta = aktywny ? `Rok: ${aktywny}` : "Wybierz rok";
+    const etykieta = aktywny ? `Zmień rok: ${aktywny}` : "Wybierz rok";
 
     el.innerHTML = `
       <div class="naglowek-logo">
