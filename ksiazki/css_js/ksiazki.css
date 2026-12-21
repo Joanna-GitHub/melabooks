@@ -96,6 +96,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   display: inline-block;
   position: relative;
   display: inline-block;
+  margin-left: auto;            /* ← to wypycha na prawo */
 }
 .naglowek-lata summary {
   cursor: pointer;
