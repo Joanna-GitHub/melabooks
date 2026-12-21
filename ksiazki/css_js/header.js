@@ -16,8 +16,10 @@
       return `<a href="ksiazki-${rok}.html"${cls}>${rok}</a>`;
     }).join("");
 
-    // "Strona główna" — aktywna, gdy nie jesteśmy na stronie rocznej (np. index.html)
     const homeCls = aktywny === null ? ' class="active"' : '';
+
+    // Etykieta w <summary> — pokazuje aktywny rok albo "Wybierz rok"
+    const etykieta = aktywny ? `Rok: ${aktywny}` : "Wybierz rok";
 
     el.innerHTML = `
       <div class="naglowek-logo">
@@ -25,8 +27,12 @@
       </div>
       <nav>
         <a href="index.html"${homeCls}>Strona główna</a>
-        <span class="naglowek-etykieta">Wybierz rok:</span>
-        ${linki}
+        <details class="naglowek-lata">
+          <summary>${etykieta} ▾</summary>
+          <div class="naglowek-lata-lista">
+            ${linki}
+          </div>
+        </details>
       </nav>
     `;
   }
