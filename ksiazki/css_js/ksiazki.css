@@ -34,14 +34,14 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   padding: 12px 20px;
   margin: 0 auto;
   width: 100%;
-  max-width: 1920px;            /* ← limit na cały header (logo + nav) */
-  box-sizing: border-box;       /* ← żeby padding nie wychodził poza 100% */
+  max-width: 1920px;
+  box-sizing: border-box;
   justify-content: space-between;
-  background-color:#F3E6D3!important;
+  background-color: #F3E6D3 !important;
   box-shadow: 0px 10px 20px #281608;
   position: sticky;
   top: 0;
-  z-index: 50;                  /* ← żeby header był nad okładkami */
+  z-index: 50;
 }
 
 .naglowek-logo {
@@ -60,8 +60,8 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   gap: 6px;
   padding: 6px 10px;
   justify-content: flex-start;
-  flex: 1;                      /* ← zajmuje resztę szerokości w .naglowek */
-  width: 100%;                  /* ← żeby nav mógł się rozciągnąć do 1920px */
+  flex: 1;
+  width: 100%;
 }
 
 .naglowek nav a {
@@ -90,14 +90,17 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   padding: 0 6px 0 4px;
 }
 
-/* Rozwijane menu lat */
+/* Rozwijane menu (Wyróżnione, Wybierz rok, …) */
 .naglowek-lata {
   position: relative;
   display: inline-block;
-  position: relative;
-  display: inline-block;
-  margin-left: auto;            /* ← to wypycha na prawo */
 }
+
+/* Pierwsza pozycja po prawej — wypycha siebie i resztę na prawo */
+.naglowek-lata:first-of-type {
+  margin-left: auto;
+}
+
 .naglowek-lata summary {
   cursor: pointer;
   list-style: none;
@@ -109,7 +112,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   transition: background 0.2s, color 0.2s;
   white-space: nowrap;
   user-select: none;
-  line-height: 1.4;             /* ← spójne z <a> (zamiast 1, które ściskało) */
+  line-height: 1.4;
 }
 .naglowek-lata summary::-webkit-details-marker { display: none; }
 .naglowek-lata summary:hover,
@@ -117,10 +120,11 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   background: #805A3B;
   color: #fff8ee;
 }
+
 .naglowek-lata-lista {
   position: absolute;
   top: 100%;
-  right: 0;                     /* ← lista wyrównana do prawej (bo przycisk jest po prawej) */
+  right: 0;
   margin-top: 6px;
   background: #fff8ee;
   border: 2px solid #805A3B;
