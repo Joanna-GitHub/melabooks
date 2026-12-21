@@ -31,9 +31,11 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   display: flex;
   align-items: center;
   gap: 20px;
-  padding: 12px 20px 0;
-  max-width: 1200px;
+  padding: 12px 20px 12px;
   margin: 0 auto;
+  width: 100%;                    /* ← żeby nav zajął całą szerokość */
+  justify-content: space-between; 
+  background-color:#f8d6a1;
 }
 
 .naglowek-logo {
@@ -51,6 +53,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   align-items: center;
   gap: 6px;
   padding: 6px 10px;
+  max-width: 1920px;
 }
 
 .naglowek nav a {
