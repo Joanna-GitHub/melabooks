@@ -21,7 +21,7 @@ function gwiazdki(rating) {
 }
 
 // === KONFIGURACJA ===
-const LATA = [2024, 2025];     // lata — dodawaj kolejne, jeśli tworzysz nowe pliki
+const LATA = [2023, 2024, 2025];     // lata — dodawaj kolejne, jeśli tworzysz nowe pliki
 const ILE_Z_ROKU = 5;          // ile książek losować z każdego roku
 
 // === STAN ===
