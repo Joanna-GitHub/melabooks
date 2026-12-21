@@ -95,6 +95,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   transition: background 0.2s, color 0.2s;
   white-space: nowrap;
   user-select: none;
+  line-height: 1; 
 }
 .naglowek-lata summary::-webkit-details-marker { display: none; } /* ukryj trójkąt w Safari */
 .naglowek-lata summary:hover,
