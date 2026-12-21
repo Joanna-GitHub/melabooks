@@ -16,18 +16,21 @@
       return `<a href="ksiazki-${rok}.html"${cls}>${rok}</a>`;
     }).join("");
 
-    const wszystkieCls = aktywny === null ? ' class="active"' : '';
+    // "Strona główna" — aktywna, gdy nie jesteśmy na stronie rocznej (np. index.html)
+    const homeCls = aktywny === null ? ' class="active"' : '';
 
     el.innerHTML = `
+      <div class="naglowek-logo">
+        <img src="css_js/logo.png" alt="Logo">
+      </div>
       <nav>
-        <p>Wybierz rok:</p>
-        <a href="index.html"${wszystkieCls}>Wszystkie</a>
+        <a href="index.html"${homeCls}>Strona główna</a>
+        <span class="naglowek-etykieta">Wybierz rok:</span>
         ${linki}
       </nav>
     `;
   }
 
-  // Wywołanie WEWNĄTRZ IIFE — tutaj zbudujHeader istnieje
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", zbudujHeader);
   } else {
