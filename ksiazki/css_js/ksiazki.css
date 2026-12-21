@@ -49,13 +49,15 @@ p.norm-text, p.bigger-p {margin-top:60px;}
 }
 
 .naglowek nav {
-  flex: 1;                      /* ← zajmuje resztę szerokości po logo */
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   padding: 6px 10px;
   justify-content: flex-start;
+  max-width: 1920px;
+  margin: 0 auto;               /* ← wyśrodkowanie */
+  width: 100%;                  /* ← żeby nav mógł się rozciągnąć do 1920px */
 }
 
 .naglowek nav a {
