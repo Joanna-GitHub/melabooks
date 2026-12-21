@@ -19,7 +19,7 @@ h1 {
   text-align: center;
   font-size: 50px;
 }
-.main-body {max-width:1920px; margin:auto; width:90%;}
+.main-body {max-width:1920px; margin:auto; width:90%; flex: 1 0 auto;/* ← rośnie, żeby wypełnić miejsce */}
 
 @media (max-width: 1600px) { h1 { font-size: 40px; } }
 @media (max-width: 600px)  { h1 { font-size: 30px; } }
