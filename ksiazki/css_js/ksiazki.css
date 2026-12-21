@@ -94,7 +94,8 @@ p.norm-text, p.bigger-p {margin-top:60px;}
 .naglowek-lata {
   position: relative;
   display: inline-block;
-  margin-left: auto;            /* ← wypycha na prawo */
+  position: relative;
+  display: inline-block;
 }
 .naglowek-lata summary {
   cursor: pointer;
