@@ -22,6 +22,7 @@ h1 {
 
 p.norm-text {font-size:18px; text-align:center;}
 p.bigger-p {font-size:26px; font-weight:600; text-align:center;}
+p.norm-text, p.bigger-p {margin-top:60px;}
 
 /* =========================================================
    HEADER (logo + menu)
