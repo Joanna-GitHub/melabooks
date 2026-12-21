@@ -21,7 +21,7 @@
 
     el.innerHTML = `
       <div class="naglowek-logo">
-        <img src="css_js/logo.png" alt="Logo">
+        <img src="ksiazki/img/reading.jpg" alt="Logo">
       </div>
       <nav>
         <a href="index.html"${homeCls}>Strona główna</a>
