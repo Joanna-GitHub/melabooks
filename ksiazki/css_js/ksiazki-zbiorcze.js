@@ -20,12 +20,15 @@ function gwiazdki(rating) {
   return "★".repeat(r) + '<span class="pusta">' + "★".repeat(5 - r) + "</span>";
 }
 
-let wszystkie = [];     // wszystkie książki z wszystkich lat
+// === KONFIGURACJA ===
+const LATA = [2024, 2025];     // lata — dodawaj kolejne, jeśli tworzysz nowe pliki
+const ILE_Z_ROKU = 5;          // ile książek losować z każdego roku
+
+// === STAN ===
+let wszystkie = [];            // aktualna próbka (po losowaniu)
+let pelnaLista = [];           // pełna lista (do ponownego losowania)
 let aktualnyFiltr = "all";
 let aktualnyTag = null;
-
-// Lata — dodawaj kolejne, jeśli tworzysz nowe pliki
-const LATA = [2024, 2025];
 
 function zbierzTagi() {
   const set = new Set();
@@ -35,6 +38,45 @@ function zbierzTagi() {
     }
   });
   return [...set].sort((a, b) => a.localeCompare(b, "pl"));
+}
+
+// Fisher-Yates — tasuje kopię tablicy
+function tasuj(arr) {
+  const kopia = arr.slice();
+  for (let i = kopia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [kopia[i], kopia[j]] = [kopia[j], kopia[i]];
+  }
+  return kopia;
+}
+
+// Zwraca nową tablicę: po ILE_Z_ROKU losowych książek z każdego roku
+function losujPoLatach(lista) {
+  const poRoku = {};
+  lista.forEach(k => {
+    const r = k._rok;
+    if (!poRoku[r]) poRoku[r] = [];
+    poRoku[r].push(k);
+  });
+
+  const wynik = [];
+  Object.keys(poRoku).forEach(rok => {
+    wynik.push(...tasuj(poRoku[rok]).slice(0, ILE_Z_ROKU));
+  });
+  return wynik;
+}
+
+// Sortowanie: rating malejąco, potem dateRead malejąco, potem rok
+function posortuj(lista) {
+  return lista.sort((a, b) => {
+    const ra = a.rating ?? -1;
+    const rb = b.rating ?? -1;
+    if (rb !== ra) return rb - ra;
+    const da = parseDate(a.dateRead);
+    const db = parseDate(b.dateRead);
+    if (db !== da) return db - da;
+    return (b._rok || 0) - (a._rok || 0);
+  });
 }
 
 function renderuj() {
@@ -62,7 +104,6 @@ function renderuj() {
     img.alt = `${k.title || ''} by ${k.author || ''}`;
     img.loading = 'lazy';
 
-    // etykieta roku
     if (k._rok) {
       const r = document.createElement('span');
       r.className = 'rok-etykieta';
@@ -85,7 +126,7 @@ function renderuj() {
     if (aktualnyTag) czesci.push(`tag: ${aktualnyTag}`);
     info.textContent = czesci.length
       ? `Filtr: ${czesci.join(" + ")} — ${lista.length} książek`
-      : `Wszystkie książki — ${lista.length}`;
+      : `Wylosowane książki — ${lista.length} (${ILE_Z_ROKU} z każdego roku)`;
   }
 }
 
@@ -221,6 +262,13 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') zamknijModal();
 });
 
+// Ponowne losowanie z pełnej listy
+function losujPonownie() {
+  if (!pelnaLista.length) return;
+  wszystkie = posortuj(losujPoLatach(pelnaLista));
+  renderuj();
+}
+
 async function wczytajWszystkie() {
   const kontener = document.getElementById('kontener-okladek');
   try {
@@ -232,26 +280,19 @@ async function wczytajWszystkie() {
           return [];
         }
         const dane = await res.json();
-        // dodaj rok do każdej książki
         return dane.map(k => ({ ...k, _rok: rok }));
       })
     );
-    wszystkie = wyniki.flat();
-
-    // sortowanie: rating malejąco, potem dateRead malejąco, potem rok
-    wszystkie.sort((a, b) => {
-      const ra = a.rating ?? -1;
-      const rb = b.rating ?? -1;
-      if (rb !== ra) return rb - ra;
-      const da = parseDate(a.dateRead);
-      const db = parseDate(b.dateRead);
-      if (db !== da) return db - da;
-      return (b._rok || 0) - (a._rok || 0);
-    });
+    pelnaLista = wyniki.flat();
+    wszystkie = posortuj(losujPoLatach(pelnaLista));
 
     zbudujFiltry();
     zbudujFiltryTagow();
     renderuj();
+
+    // przycisk "Losuj ponownie"
+    const btn = document.getElementById('losuj');
+    if (btn) btn.addEventListener('click', losujPonownie);
   } catch (e) {
     kontener.innerHTML = `<p>Błąd: ${e.message}</p>`;
   }
