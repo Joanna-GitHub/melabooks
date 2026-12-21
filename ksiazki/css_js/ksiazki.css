@@ -2,13 +2,17 @@
    PODSTAWY
    ========================================================= */
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
   background-image:
     radial-gradient(at 9.2% 73.7%, #f8d6a1 0px, transparent 50%),
     radial-gradient(at 92.3% 7.6%, #dcb57e 0px, transparent 50%);
   background-repeat: no-repeat;
+  background-attachment: fixed;  
   font-family: Georgia, serif;
   color: #281608;
-  margin: 0;
 }
 
 h1 {
