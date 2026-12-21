@@ -126,6 +126,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   padding: 6px 12px;
   border-radius: 8px;
   white-space: nowrap;
+  text-align: center;
 }
 .naglowek-lata-lista a:hover {
   background: #805A3B;
@@ -136,7 +137,7 @@ p.norm-text, p.bigger-p {margin-top:60px;}
   color: #fff8ee;
 }
 
-@media (max-width:1000px) {header#naglowek nav a, header#naglowek nav .naglowek-etykieta {font-size:16px;}}
+@media (max-width:1000px) {header#naglowek nav a, header#naglowek nav .naglowek-etykieta, header#naglowek nav .naglowek-lata summar {font-size:16px;}}
 
 /* =========================================================
    SIATKA OKŁADEK
